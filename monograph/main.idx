@@ -1,0 +1,223 @@
+\indexentry{objects}{5}
+\indexentry{Trajectories}{5}
+\indexentry{trajectory}{6}
+\indexentry{trace}{6}
+\indexentry{object}{6}
+\indexentry{constraint fields}{7}
+\indexentry{constraint field}{7}
+\indexentry{reachable set}{7}
+\indexentry{reachability geometry}{7}
+\indexentry{instantaneous evaluation map}{9}
+\indexentry{observationally equivalent at $t$}{11}
+\indexentry{Noun Fallacy}{13}
+\indexentry{label projection}{13}
+\indexentry{object labels}{13}
+\indexentry{safe for a functional}{15}
+\indexentry{pre-semantic possibility space}{17}
+\indexentry{admissibility field}{17}
+\indexentry{content space}{18}
+\indexentry{graded admissibility field}{19}
+\indexentry{reachability}{21}
+\indexentry{reachable set}{21}
+\indexentry{agent-indexed reachable set}{21}
+\indexentry{cumulative reachable set}{22}
+\indexentry{operationally possible}{22}
+\indexentry{operationally impossible}{23}
+\indexentry{query-intervention class}{23}
+\indexentry{[}{23}
+\indexentry{distinctions}{25}
+\indexentry{distinction}{25}
+\indexentry{reachability-relevant}{26}
+\indexentry{distinction count}{26}
+\indexentry{state space}{33}
+\indexentry{admissibility relation}{33}
+\indexentry{adjacency matrix}{34}
+\indexentry{reachability matrix}{34}
+\indexentry{mutually reachable}{35}
+\indexentry{strongly connected components}{35}
+\indexentry{product admissibility relation}{35}
+\indexentry{probability space}{37}
+\indexentry{Hilbert space}{37}
+\indexentry{filtration}{39}
+\indexentry{statistical manifold}{41}
+\indexentry{Fisher information metric}{42}
+\indexentry{vector field}{45}
+\indexentry{integral curve}{45}
+\indexentry{Nagumo condition}{45}
+\indexentry{Lyapunov stable}{47}
+\indexentry{asymptotically stable}{47}
+\indexentry{Lyapunov function}{47}
+\indexentry{weighted admissibility graph}{49}
+\indexentry{graph Laplacian}{50}
+\indexentry{algebraic connectivity}{50}
+\indexentry{reachability centrality}{51}
+\indexentry{category}{53}
+\indexentry{functor}{53}
+\indexentry{natural transformation}{54}
+\indexentry{colimit}{55}
+\indexentry{fiber bundle}{57}
+\indexentry{total space}{57}
+\indexentry{base space}{57}
+\indexentry{projection}{57}
+\indexentry{fiber}{57}
+\indexentry{projection information entropy}{58}
+\indexentry{section}{58}
+\indexentry{reachability volume}{61}
+\indexentry{reachability frontier}{61}
+\indexentry{topological entropy}{63}
+\indexentry{boundary pressure coefficient}{65}
+\indexentry{time-dependent admissibility indicator}{65}
+\indexentry{dynamic depletion coefficient}{65}
+\indexentry{admissibility manifold}{73}
+\indexentry{local continuation distribution}{73}
+\indexentry{admissibility horizon}{74}
+\indexentry{continuation distribution}{75}
+\indexentry{Riemann curvature tensor}{79}
+\indexentry{sectional curvature}{79}
+\indexentry{representational mixing}{83}
+\indexentry{inverse problem}{85}
+\indexentry{vertical space}{85}
+\indexentry{horizontal space}{85}
+\indexentry{mixed vertical-horizontal curvature}{85}
+\indexentry{projected curvature}{85}
+\indexentry{forward model}{86}
+\indexentry{inverse curvature problem}{86}
+\indexentry{reconstruction problem}{93}
+\indexentry{minimum singular value}{93}
+\indexentry{Tikhonov-regularised reconstruction}{95}
+\indexentry{history space}{101}
+\indexentry{uniform metric}{101}
+\indexentry{compression operator}{101}
+\indexentry{compression ratio}{102}
+\indexentry{sufficient}{105}
+\indexentry{minimal sufficient compression}{106}
+\indexentry{reconstruction operator}{109}
+\indexentry{perfect reconstruction}{109}
+\indexentry{minimum-error reconstruction}{109}
+\indexentry{Lipschitz stable}{113}
+\indexentry{decaying higher-order interactions}{113}
+\indexentry{fading memory}{114}
+\indexentry{structurally stable}{114}
+\indexentry{memory system}{117}
+\indexentry{actual trajectory}{119}
+\indexentry{counterfactual trajectory}{119}
+\indexentry{divergence depth}{120}
+\indexentry{compressed-indistinguishable}{124}
+\indexentry{indistinguishability class}{124}
+\indexentry{forgetting operator}{127}
+\indexentry{perceptual system}{135}
+\indexentry{contextualised fiber}{136}
+\indexentry{belief state}{139}
+\indexentry{belief manifold}{139}
+\indexentry{epistemic admissibility field}{140}
+\indexentry{belief rigidity}{140}
+\indexentry{dogmatic}{141}
+\indexentry{belief trajectory}{143}
+\indexentry{constraint potential}{143}
+\indexentry{constrained inference action}{143}
+\indexentry{admissibility barrier potential}{145}
+\indexentry{memory field}{147}
+\indexentry{forgetting rate}{147}
+\indexentry{input intensity}{147}
+\indexentry{exponential moving average}{148}
+\indexentry{active memory set}{148}
+\indexentry{retrieval set}{151}
+\indexentry{spreading activation}{151}
+\indexentry{cognitive reachability graph}{155}
+\indexentry{conscious}{155}
+\indexentry{unconscious}{156}
+\indexentry{self-model update map}{159}
+\indexentry{contraction mapping}{159}
+\indexentry{self-model fixed point}{159}
+\indexentry{regularised}{160}
+\indexentry{maintains personal identity}{160}
+\indexentry{synthetic cognitive agent}{163}
+\indexentry{meaning}{171}
+\indexentry{semantic content}{171}
+\indexentry{semantically degenerate}{172}
+\indexentry{ambiguity degree}{172}
+\indexentry{semantic reachability ratio}{175}
+\indexentry{stable semantic category}{175}
+\indexentry{semantic reachability distance}{179}
+\indexentry{projection failure}{183}
+\indexentry{structural landmarks}{185}
+\indexentry{landmark signature}{185}
+\indexentry{linguistic residue}{187}
+\indexentry{semantic density}{188}
+\indexentry{common ground}{189}
+\indexentry{document constraint graph}{191}
+\indexentry{document geometry distance}{191}
+\indexentry{computation state space}{197}
+\indexentry{admissibility field}{197}
+\indexentry{Markov blanket}{199}
+\indexentry{constraint-preserving architecture}{201}
+\indexentry{CPA}{201}
+\indexentry{token-level admissibility checker}{202}
+\indexentry{mutually compatible}{203}
+\indexentry{collectively stable}{203}
+\indexentry{deadlock}{204}
+\indexentry{plenum}{205}
+\indexentry{collective admissibility}{205}
+\indexentry{Distinction-centred computation}{207}
+\indexentry{distinction-centred}{207}
+\indexentry{admissibility auditor}{209}
+\indexentry{admissibility auditor}{209}
+\indexentry{error-correcting code}{211}
+\indexentry{metabolic closure}{217}
+\indexentry{Disease}{218}
+\indexentry{Homeostasis}{218}
+\indexentry{keystone species}{225}
+\indexentry{emergent intelligence}{227}
+\indexentry{population state space}{229}
+\indexentry{genotype-phenotype map}{231}
+\indexentry{genetic degeneracy}{231}
+\indexentry{collective belief manifold}{237}
+\indexentry{Repair}{243}
+\indexentry{reachability deficit}{243}
+\indexentry{repair operator}{243}
+\indexentry{measure-non-decreasing}{244}
+\indexentry{minimal repair}{245}
+\indexentry{radical repair}{245}
+\indexentry{repair algebra}{247}
+\indexentry{repair orbit}{251}
+\indexentry{repair fixed point}{251}
+\indexentry{locally asymptotically stable}{252}
+\indexentry{governance system}{253}
+\indexentry{coordination cost}{255}
+\indexentry{resilience margin}{258}
+\indexentry{scalar capacity field}{263}
+\indexentry{capacity transport equation}{263}
+\indexentry{transport field}{267}
+\indexentry{transport field equation}{267}
+\indexentry{topological trap}{269}
+\indexentry{entropy field}{271}
+\indexentry{entropy field equation}{271}
+\indexentry{Lamphrodyne relaxation}{279}
+\indexentry{field strain}{279}
+\indexentry{Lamphrodyne relaxation}{279}
+\indexentry{anthropic admissibility field}{285}
+\indexentry{foundation model}{293}
+\indexentry{safe}{303}
+\indexentry{general intelligence}{307}
+\indexentry{distinction-sensitive reachability volume}{313}
+\indexentry{invariant core}{322}
+\indexentry{indexed}{331}
+\indexentry{small coupling condition}{335}
+\indexentry{capacity field}{343}
+\indexentry{transport field}{343}
+\indexentry{obligation field}{343}
+\indexentry{RSVP triple}{343}
+\indexentry{admissible}{343}
+\indexentry{admissibility set}{343}
+\indexentry{reachable set}{344}
+\indexentry{reachability volume}{344}
+\indexentry{system health}{345}
+\indexentry{lamphrodyne relaxation}{345}
+\indexentry{CLIO projection}{347}
+\indexentry{fiber}{347}
+\indexentry{collapses}{348}
+\indexentry{collapse mixing field}{348}
+\indexentry{CLIO intelligence}{348}
+\indexentry{reconstruction operator}{348}
+\indexentry{admissibility-preserving}{348}
+\indexentry{retrieval set}{351}

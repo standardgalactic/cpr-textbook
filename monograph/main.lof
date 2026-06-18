@@ -1,0 +1,110 @@
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {2.1}{\ignorespaces A trajectory $\mitgamma $ through the admissibility field $\symcal {A}$ leaves a compressed residue $\symcal {C}(\mitgamma )$. Contents of $\symcal {U}\setminus \symcal {A}$ are unreachable.}}{10}{figure.caption.7}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {5.1}{\ignorespaces The reachable set $\symcal {R}_{\symcal {A}}(x_0,T)$ expands with horizon $T$ but is bounded by $\symcal {A}$. Sample admissible trajectories are shown in light red.}}{24}{figure.caption.8}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {12.1}{\ignorespaces HYDRA: the colimit $\mathrm {colim}\,\symcal {A}_i$ is the minimal collective admissibility field compatible with all agents. The universal arrow $u$ is unique.}}{59}{figure.caption.9}%
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {13.1}{\ignorespaces The projection $\mitpi : X \to M$ maps fibers to base points. Fiber entropy $S_\mitpi (m) = \log \operatorname {Vol}(\mitpi ^{-1}(m))$ measures representational ambiguity. $m_2$ has higher entropy than $m_1$.}}{61}{figure.caption.10}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {15.1}{\ignorespaces The admissibility boundary $\partial \symcal {A}_t = \{x : \mitPhi (x,t) - \mitmu S(x,t) = \mittheta \}$ separates admissible states (above) from inadmissible states (below). The outward normal $\mathbf {n}$ governs boundary motion.}}{69}{figure.caption.11}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {17.1}{\ignorespaces The belief manifold $\symcal {B}$ with Fisher metric $g_{ij}$. Optimal inference follows the geodesic from prior $b_0$ to posterior $b^*$. Admissibility constraints force longer paths (dashed).}}{81}{figure.caption.12}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {19.1}{\ignorespaces Projection collapse occurs when $\mitpi (x_1) = \mitpi (x_2) = m$ yet $\symcal {R}(x_1,T) \neq \symcal {R}(x_2,T)$. From $m$ alone, the system cannot determine which future it faces.}}{90}{figure.caption.13}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {27.1}{\ignorespaces The compression-reconstruction pipeline. $\symcal {C}$ maps histories to compressed records; $\symcal {D}$ attempts reconstruction. The truncation stability bound limits error when interactions decay at rate $\mitalpha _k$.}}{125}{figure.caption.14}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {65.1}{\ignorespaces Repair orbit converging to the fixed point $x^*$. A damaged state $x_{\rm dmg}$ is mapped back into $\symcal {A}$; iterated repair converges when $\mitrho (J_{\symcal {R}}) < 1$. The fixed point maximises reachability volume.}}{272}{figure.caption.15}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {70.1}{\ignorespaces The RSVP triple $(\mitPhi , \mathbf {v}, S)$ over a spatial domain. Capacity $\mitPhi $ (blue gradient) decreases rightward. Transport $\mathbf {v}$ (gold arrows) drives flow. Entropy $S$ (red dots) grows rightward. The admissibility boundary $\partial \symcal {A}$ separates viable from non-viable regions.}}{293}{figure.caption.16}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {80.1}{\ignorespaces AI projection collapse: distinct semantic concepts (Paris, France, city, capital) map to the same latent point $z_1$. The model generates the fiber centroid, which corresponds to no real fact.}}{329}{figure.caption.17}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {figure}{\numberline {89.1}{\ignorespaces The CPR Master Theorem. The Constraint--Projection--Reachability triad is the universal structure; the Master Theorem characterises meaning preservation across all domains.}}{367}{figure.caption.18}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsfinish 

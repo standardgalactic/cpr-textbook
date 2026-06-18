@@ -1,0 +1,2426 @@
+WEBVTT
+
+00:00.000 --> 00:06.940
+What if I told you that literally every single noun in the English language is mathematically
+
+00:06.940 --> 00:12.100
+flawed? I mean, it's a pretty bold claim. Right. But seriously, think about it. The chair you're
+
+00:12.100 --> 00:18.060
+sitting in right now, the company you work for, the coffee cup on your desk, even the concept of
+
+00:18.060 --> 00:24.700
+who you are. Yeah, the idea that none of those actually exist as static things. It is a profoundly
+
+00:24.700 --> 00:29.680
+disorienting thought. It really is, because we build our whole understanding of reality on this
+
+00:29.680 --> 00:34.720
+assumption that the universe is just like a giant collection of objects. Exactly. We think of
+
+00:34.720 --> 00:39.800
+reality like a bucket of Lego bricks. Yeah. You have the bricks, they're solid, they're nouns,
+
+00:39.800 --> 00:44.620
+and you just sort of stack them together to make stuff. But today we're doing a deep dive into a
+
+00:44.620 --> 00:50.540
+framework that actually proves, like mathematically proves, that the universe is entirely made of
+
+00:50.540 --> 00:56.160
+verbs. Verbs, like flowing processes. And our human brains are basically just playing this massive
+
+00:56.160 --> 01:01.280
+trick on us to make it look like solid objects. Right. So we are looking at this really staggering
+
+01:01.280 --> 01:07.660
+monograph from 2026 by an independent researcher. They go by the name Flickr Techion. Yeah, Flicksonen.
+
+01:07.900 --> 01:13.360
+And the text is called Constraint Projection and Reachability, A Geometric Theory of Cognition,
+
+01:13.620 --> 01:18.820
+Meaning, and Complex Systems. It is a dense read, but we are going to focus on the preface
+
+01:18.820 --> 01:24.260
+and the first five chapters of this 12-part epic. And the mission here for this deep dive
+
+01:24.260 --> 01:30.620
+is to completely rewire how you, the listener, perceive reality. We are going to systematically
+
+01:30.620 --> 01:36.440
+dismantle a 400-year-old scientific assumption. It's ambitious. Totally. But before we get to the
+
+01:36.440 --> 01:40.360
+heavy math, there's this quote right at the beginning of the text from the physicist Erwin
+
+01:40.360 --> 01:44.740
+Schrodinger. And I think it perfectly sets the stakes. Oh, I love this quote. He says,
+
+01:44.740 --> 01:50.640
+the task is not to see what no one has yet seen, but to think what nobody has yet thought about
+
+01:50.640 --> 01:54.520
+that which everybody sees. Exactly. Because everybody sees a coffee cup, right? Everybody
+
+01:54.520 --> 01:59.700
+sees a river. But we are about to think about them in a way that feels almost alien. Because the text
+
+01:59.700 --> 02:06.460
+aims to unify biology, physics, linguistics, and even artificial intelligence under one single
+
+02:06.460 --> 02:13.300
+geometric framework. Which is wild because modern science is so, well, balkanized, right?
+
+02:13.300 --> 02:19.540
+Biologists study cells. Physicists study quantum fields. Computer scientists study algorithms.
+
+02:19.960 --> 02:23.740
+Yeah. And they all treat their subjects as if they're fundamentally different categories of
+
+02:23.740 --> 02:28.340
+reality. But Flyxion argues that this separation is just a fundamental mistake.
+
+02:28.540 --> 02:33.520
+Because underneath all those specific details, they are all governed by the exact same underlying
+
+02:33.520 --> 02:39.360
+geometry. Right. A geometry of what is reachable from where. And this is what the text calls the
+
+02:39.360 --> 02:47.080
+CPR triad. Constraint, projection, and reachability. Okay, let's unpack this. To even begin to grasp
+
+02:47.080 --> 02:51.860
+this CPR framework, we really have to clear the hard drive. Like we have to unlearn our most basic
+
+02:51.860 --> 02:56.520
+instinct. We have to talk about the end of objects. The end of objects. So in the first chapter,
+
+02:56.640 --> 03:01.320
+the author sets up this confrontation between what we consider normal, they call it the standard
+
+03:01.320 --> 03:07.260
+picture, and their proposal. Which they call the trajectory primacy proposition. Right. So what is the
+
+03:07.260 --> 03:11.340
+standard picture? It's basically high school physics. Yeah. Exactly. Think back to classical
+
+03:11.340 --> 03:16.300
+mechanics. You're given a particle. You are told it's mass. You are told it's current position.
+
+03:16.520 --> 03:24.600
+Okay. I'm with you. In this view, the object is primary. The thing exists first. Then forces act
+
+03:24.600 --> 03:30.080
+upon that object. And because of those forces, the object moves. So the movement, the trajectory is
+
+03:30.080 --> 03:35.020
+secondary. Right. It's just an afterthought. It is simply what the object does. Existence first,
+
+03:35.320 --> 03:41.380
+action second, noun first, verb second. Yes. And Feliction argues mathematically that
+
+03:41.380 --> 03:47.300
+this is completely backward. Ontologically speaking, meaning at the most basic level of existence,
+
+03:47.960 --> 03:53.620
+the process comes first. The trajectory is the primary reality. The text has this great thought
+
+03:53.620 --> 03:59.160
+experiment that really helped me. It asks, what happens if you take an object and you completely freeze it
+
+03:59.160 --> 04:03.160
+in a single moment? Right. You strip away its trajectory entirely. You remove all motion,
+
+04:03.280 --> 04:07.700
+all past, all future. And what are you actually left with? You are left with a dimensionless point
+
+04:07.700 --> 04:13.120
+in a vacuum. It's completely devoid of context. It represents nothing. Because it can't do any work.
+
+04:13.220 --> 04:20.020
+It has no history, no potential. Exactly. If you freeze reality to zero time, the object essentially
+
+04:20.020 --> 04:26.180
+ceases to exist in any meaningful physical sense. Which brings us to these two definitions in the text
+
+04:26.180 --> 04:33.140
+that literally stopped me in my tracks. Definition 1.1 states that a trajectory is a continuous path
+
+04:33.140 --> 04:39.380
+through a state space. Which sounds like standard math, sure. But then definition 1.2 just flips the
+
+04:39.380 --> 04:46.220
+table. It formally defines an object as nearly a stable trajectory. Stable trajectory. Yeah. It's a
+
+04:46.220 --> 04:52.040
+process that just happens to look constant to our human perceptual systems over a very specific
+
+04:52.040 --> 04:58.180
+limited time frame. This is such a crucial concept. Because you have to ask, why do we see objects if
+
+04:58.180 --> 05:02.220
+they don't actually exist as primary entities? Right. If it's all verbs, why do I see nouns?
+
+05:02.580 --> 05:07.980
+It comes down to human cognition and evolution. Our brains evolved to survive in what scientists call
+
+05:07.980 --> 05:13.360
+the mesoscale world. The mesoscale. So the middle scale. Exactly. We aren't dealing with quantum foam,
+
+05:13.500 --> 05:18.520
+and we aren't dealing with galaxies. We are dealing with medium-sized things moving at medium speeds.
+
+05:18.520 --> 05:24.720
+Like tracking predators, foraging for fruit, not walking off a cliff. Precisely. To survive,
+
+05:24.980 --> 05:30.880
+our perceptual systems have to perform a massive compression of data. The text uses the mathematical
+
+05:30.880 --> 05:37.680
+term coarsening map. A coarsening map. So making things rougher, less detailed. Right. We take this
+
+05:37.680 --> 05:44.760
+impossibly complex, continuous flow of quantum and sensory data, and we project it down into a stable,
+
+05:44.760 --> 05:51.220
+easy-to-handle category. We slab a label on it. Tiger. Rock. Tree.
+
+05:51.220 --> 05:57.000
+And the text calls this the object fallacy. Yes. Treating objects as ontologically primary,
+
+05:57.540 --> 06:01.860
+treating them as the fundamental building blocks of reality, is not an objective description of
+
+06:01.860 --> 06:06.940
+the universe. It's just a biological cognitive convenience. It's a shortcut our brains use to
+
+06:06.940 --> 06:11.380
+keep us from getting eaten. Exactly. There is this brilliant analogy of a river in the text that
+
+06:11.380 --> 06:16.120
+really helped me visualize this. It says, a river is not a thing, but a process whose stability is the
+
+06:16.120 --> 06:20.180
+appearance of a thing. Think about it. When you look at a river, you say, oh, there is a river.
+
+06:20.180 --> 06:24.100
+You point to it like it's a noun. But what are you actually pointing at? The water you're looking
+
+06:24.100 --> 06:29.360
+at right now will be miles downstream in an hour. And the shape of the banks is constantly eroding
+
+06:29.360 --> 06:33.980
+and shifting. Right. If you try to isolate the object of the river by damming the flow,
+
+06:34.700 --> 06:39.940
+if you completely stop the trajectory of the water, the river doesn't just hold still for you to study
+
+06:39.940 --> 06:45.660
+it. No. It ceases to exist entirely. It becomes a lake or a reservoir or eventually just a dry bed.
+
+06:45.660 --> 06:50.740
+The object we call river is literally an epiphenomenon. It is a secondary byproduct
+
+06:50.740 --> 06:55.120
+of the primary process, which is the flowing of water. That's beautifully put.
+
+06:55.300 --> 07:00.260
+Okay. But I'm going to playfully push back here on behalf of the listener because I get the river
+
+07:00.260 --> 07:06.000
+analogy. Water is visibly moving. Yeah. But I'm looking at my hand right now and my hand is resting
+
+07:06.000 --> 07:11.060
+on a solid oak desk. I can knock on this desk. It hurts of my knuckle. I hear you. It has weight.
+
+07:11.060 --> 07:16.820
+It has mass. Right. It feels incredibly static. If I leave this room and come back in 10 years,
+
+07:17.140 --> 07:20.940
+this oak desk will still be sitting here in the exact same shape.
+
+07:21.060 --> 07:25.100
+So you're struggling to accept that this desk or your hand is just a flowing process.
+
+07:25.400 --> 07:29.880
+Yeah. Like, are we just playing semantic games at this point? How is my hand a trajectory?
+
+07:30.400 --> 07:33.740
+Well, what's fascinating here is that it only feels like a semantic game because
+
+07:33.740 --> 07:39.240
+your perceptual resolution is relatively low and your ton and frame is incredibly short.
+
+07:39.240 --> 07:44.340
+Okay. So my brain is giving me a user interface that says solid desk because that is useful for
+
+07:44.340 --> 07:50.320
+me. Exactly. But let's bypass your biological interface. Let's zoom in and speed up time.
+
+07:50.680 --> 07:57.640
+At the microscopic atomic level, that solid oak desk is a seething storm of vibrating molecules.
+
+07:57.760 --> 07:59.160
+Okay. Yeah. Quantum physics, I know.
+
+07:59.320 --> 08:05.360
+But it's more than that. It is constantly exchanging heat, moisture, and radiation with the air in the
+
+08:05.360 --> 08:08.040
+room. It is slowly oxidizing.
+
+08:08.040 --> 08:09.820
+So it's technically changing right now.
+
+08:10.160 --> 08:15.740
+Over a long enough timeline, that wood will dry out, crack, decompose, and turn to dust.
+
+08:16.020 --> 08:20.320
+What you are touching is not a static thing. It is a very, very slow-moving explosion.
+
+08:20.400 --> 08:22.560
+A slow-moving explosion. Wow.
+
+08:22.720 --> 08:25.680
+It is a trajectory passing through a temporary state of high stability.
+
+08:25.840 --> 08:30.460
+Okay. That covers the desk. But what about my identity? What about the eye that is perceiving
+
+08:30.460 --> 08:30.980
+the desk?
+
+08:31.080 --> 08:31.680
+Ah, the self.
+
+08:31.680 --> 08:36.580
+Yeah. My consciousness feels continuous. I remember being a kid. I feel like a persistent
+
+08:36.580 --> 08:39.700
+noun. Are you telling me that I don't exist?
+
+08:39.940 --> 08:45.920
+I am telling you that you don't exist as a static object. Biologically speaking, human
+
+08:45.920 --> 08:49.660
+cells are in a constant state of apoptosis and regeneration.
+
+08:50.360 --> 08:51.740
+Meaning they die and regrow.
+
+08:51.740 --> 08:57.260
+Right. Your skin replaces itself every few weeks. Your skeletal structure remodels itself
+
+08:57.260 --> 08:58.200
+over a decade.
+
+08:58.360 --> 09:01.440
+So the physical atoms that make up my brain and body today...
+
+09:01.440 --> 09:05.000
+Are overwhelmingly not the same atoms that were in your body when you were a child.
+
+09:05.180 --> 09:08.880
+So the material that makes me me has been swapped out entirely.
+
+09:09.020 --> 09:14.940
+Completely. There is no persistent material identity. The only thing that has remained constant
+
+09:14.940 --> 09:17.040
+from your childhood to today is the pattern.
+
+09:17.040 --> 09:17.840
+The pattern.
+
+09:17.920 --> 09:22.440
+You are a persistent pattern of metabolic and neural flow, heavily constrained by your
+
+09:22.440 --> 09:23.480
+genetics and your environment.
+
+09:23.620 --> 09:24.460
+Even my memories.
+
+09:24.760 --> 09:29.600
+Your memories are not physical photographs stored in a vault. They are pathways of electrical
+
+09:29.600 --> 09:33.220
+trajectories constantly being refired and reconstructed.
+
+09:33.280 --> 09:36.160
+I am not a noun. I am a highly stabilized trajectory.
+
+09:36.460 --> 09:41.160
+That takes a minute to sink in. Weed are just processes that look like things because
+
+09:41.160 --> 09:46.800
+our biological cameras are taking incredibly blurry, low-resolution snapshots of reality.
+
+09:47.040 --> 09:52.540
+And that biological habit of taking snapshots brings us to the next major problem in the
+
+09:52.540 --> 09:53.440
+CPR framework.
+
+09:53.440 --> 09:59.980
+Right. Segment two. Because if reality is actually made of these continuous flowing trajectories,
+
+10:00.320 --> 10:06.320
+if everything is a verb, why do scientists and everyday people obsess over instantaneous states?
+
+10:06.640 --> 10:10.300
+Why are we so addicted to the snapshot if it's fundamentally a lie?
+
+10:10.700 --> 10:11.800
+Yeah. Why do we do it?
+
+10:11.800 --> 10:18.120
+We are addicted to the snapshot because recording a state is cheap. It is computationally and cognitively easy.
+
+10:18.260 --> 10:22.140
+Right. Measuring the temperature of a room at exactly 12 p.m. is easy.
+
+10:22.260 --> 10:27.680
+But tracking the individual trajectories of billions of air molecules over five hours is practically impossible.
+
+10:27.680 --> 10:34.060
+But Flyxion's text proves that this convenience comes at a massive, often dangerous, informational cost.
+
+10:34.180 --> 10:42.020
+Yes. The text introduces this concept called the instantaneous evaluation map. Mathematically, it's denoted as script E sub T.
+
+10:42.240 --> 10:43.900
+E sub T. Okay. What does that represent?
+
+10:43.900 --> 10:49.460
+It represents the act of taking a measurement at a single, isolated moment in time.
+
+10:50.280 --> 10:56.760
+You take a rich, massive, historical trajectory, and you crush it down into a single point on a graph.
+
+10:57.260 --> 10:58.080
+You take a snapshot.
+
+10:58.420 --> 11:02.560
+And when you do that, you trigger what the text calls the recovery asymmetry.
+
+11:03.060 --> 11:03.440
+Yes.
+
+11:03.440 --> 11:10.340
+I want to spend some time on this because this asymmetry feels like the root of so many terrible decisions in the world.
+
+11:10.440 --> 11:11.100
+It really is.
+
+11:11.480 --> 11:18.660
+The text says a state tells you where a system is. A trajectory tells you how it got there and what it is capable of doing next.
+
+11:18.840 --> 11:29.620
+Think about it like a movie versus a photograph. If you have the entire movie, the trajectory, you can always hit pause. You can extract a single frame, a snapshot at any given second.
+
+11:29.800 --> 11:32.460
+So you can always derive the state from the trajectory.
+
+11:32.460 --> 11:33.060
+Exactly.
+
+11:33.320 --> 11:42.740
+But the asymmetry means it doesn't work in reverse. If I hand you a single, isolated photograph of a car driving on a highway, you cannot derive the movie from it.
+
+11:42.760 --> 11:46.140
+You don't know where the car started. You don't know if it's accelerating or hitting the brakes.
+
+11:46.260 --> 11:49.120
+You don't know if the driver's having a heart attack or just listening to a podcast.
+
+11:49.700 --> 12:00.100
+Right. The mathematics in the text prove this using Proposition 2.1. It states that the instantaneous evaluation map, E sub T, is non-injective.
+
+12:00.100 --> 12:06.500
+Wait. Non-injective. Let's translate that for a second. We need to explain this clearly because the math terminology can be a bit of a wall.
+
+12:06.760 --> 12:10.820
+Of course. Non-injective simply means a many-to-one mapping.
+
+12:11.120 --> 12:12.660
+Okay. Many-to-one. Give me an example.
+
+12:12.660 --> 12:22.740
+Imagine a massive sports stadium with one single exit door. You have thousands of different aisles, stairwells, and pathways inside the stadium. These are the trajectories.
+
+12:22.800 --> 12:24.020
+Okay. Thousands of paths.
+
+12:24.160 --> 12:35.500
+But they all funnel down to that one single door. If I'm standing outside the door and I see a person walk out, which is the snapshot, the state-state, I have absolutely no idea which winding path they took to get there.
+
+12:35.500 --> 12:40.720
+Ah. Many different internal paths mapped to one single exit state.
+
+12:40.800 --> 12:54.460
+Exactly. So mathematically, if you measure a system and find it in state X at time zero, there are an uncountable infinite number of different trajectories that could all coincidentally pass through that exact same point X at that exact moment.
+
+12:54.460 --> 13:02.380
+So by taking the snapshot, you haven't just simplified the data. You have irrevocably destroyed the causal history of the system.
+
+13:02.620 --> 13:07.600
+The causal history is gone. You are literally blinding yourself to the why and the how.
+
+13:08.040 --> 13:15.280
+The text grounds this with three specific case studies that really bring this non-injective problem to life. Let's walk through them.
+
+13:15.460 --> 13:16.460
+Okay. The first one is thermodynamics.
+
+13:17.460 --> 13:20.120
+Thermodynamics, the classic example of the snapshot trial.
+
+13:20.500 --> 13:22.960
+Let's expand on the stadium analogy using balloons.
+
+13:22.960 --> 13:29.900
+Imagine two identical balloons filled with gas. We take a snapshot measurement, what we call the macro state.
+
+13:29.960 --> 13:31.700
+We measure the temperature and the pressure.
+
+13:31.800 --> 13:39.500
+Right. Both balloons register exactly 70 degrees and one atmosphere of pressure. According to the snapshot, they are identical systems.
+
+13:39.800 --> 13:44.060
+But the macro state is a many-to-one mapping. It hides the microscopic history.
+
+13:44.300 --> 13:52.840
+Exactly. If we look at the trajectories of the billions of individual gas molecules, the micro state history, they could be radically different.
+
+13:52.840 --> 13:53.360
+How so?
+
+13:53.360 --> 13:59.240
+Well, balloon A might have been sitting in a stable 70-degree room for three days, gently equalizing.
+
+13:59.740 --> 14:01.840
+The molecules are relatively calm.
+
+14:02.080 --> 14:03.180
+Okay. And balloon B?
+
+14:03.540 --> 14:11.140
+Balloon B might have been super chilled to freezing and then violently compressed and blasted with heat just three seconds before you took the measurement.
+
+14:11.840 --> 14:15.300
+Its molecules are in absolute chaos, ricocheting wildly.
+
+14:15.300 --> 14:22.340
+But at the exact millisecond you took the snapshot, that chaos happened to average out to 70 degrees in one atmosphere.
+
+14:22.560 --> 14:29.800
+Right. And if you try to predict what those balloons will do next, based only on the identical snapshots, you will fail.
+
+14:29.980 --> 14:39.580
+Because balloon A will just sit there. Balloon B might, like, explode three seconds later because of the latent kinetic energy you couldn't see in the static macro state.
+
+14:39.580 --> 14:42.080
+The snapshot hides the explosive history.
+
+14:42.580 --> 14:51.800
+That is terrifying when you think about how we apply that logic to complex systems, which leads to the second case study, developmental biology.
+
+14:52.140 --> 14:56.340
+In biology, the snapshot is the adult form of an organism known as the phenotype.
+
+14:56.400 --> 14:56.600
+Great.
+
+14:56.960 --> 15:03.700
+The text points out that you can have two adult organisms, let's say two fruit flies, that look completely identical under a microscope.
+
+15:04.200 --> 15:07.220
+Their adult state is the same. They have the same wingspan, same eye color.
+
+15:07.220 --> 15:13.160
+But they arrived at that identical snapshot via completely different developmental trajectories.
+
+15:13.360 --> 15:22.600
+Yes. The process of an embryo growing into an adult involves incredibly complex cascades of cell migration, gene expression, protein folding.
+
+15:23.300 --> 15:25.960
+It is a massive, highly sensitive trajectory.
+
+15:26.220 --> 15:28.040
+So fly A developed normally.
+
+15:28.240 --> 15:32.360
+Right. But fly B might have suffered a severe heat shock during his larval stage.
+
+15:32.360 --> 15:38.500
+That shock triggered emergency backup genetic pathways to force the development of normal wings, despite the trauma.
+
+15:39.040 --> 15:40.980
+So the adult snapshot looks the same.
+
+15:41.360 --> 15:44.400
+But the developmental trajectory, the video, was totally different.
+
+15:44.660 --> 15:46.960
+Why does that matter if the final fly looks fine?
+
+15:47.400 --> 15:50.320
+It matters because the trajectory encodes latent vulnerabilities.
+
+15:50.320 --> 15:57.880
+If both of those adult flies are later exposed to a mild environmental toxin, fly A might brush it off.
+
+15:58.660 --> 15:59.100
+And fly B.
+
+15:59.440 --> 16:07.160
+Fly B, whose biological system is already fundamentally stressed and relying on exhausted backup pathways from its larval trauma, will die immediately.
+
+16:07.580 --> 16:07.880
+Wow.
+
+16:08.160 --> 16:12.080
+The snapshot of the adult fly tells you absolutely nothing about its systemic resilience.
+
+16:12.520 --> 16:13.580
+You have to know the history.
+
+16:13.720 --> 16:15.540
+You cannot derive the movie from the photograph.
+
+16:15.540 --> 16:24.800
+This brings me to the third case study, which is the one that really hit home for me personally, because it applies to everyday human life, institutions, and organizations.
+
+16:25.180 --> 16:26.440
+How do you evaluate a company?
+
+16:26.940 --> 16:28.680
+You usually look at its formal state.
+
+16:28.900 --> 16:29.140
+Right.
+
+16:29.300 --> 16:30.460
+You look at the org chart.
+
+16:30.960 --> 16:33.220
+Let's say we have company A and company B.
+
+16:33.760 --> 16:34.720
+You look at the snapshot.
+
+16:35.240 --> 16:41.400
+They have the exact same hierarchical structure, same department, same number of personnel, same written rulebook.
+
+16:41.400 --> 16:46.460
+On paper, at this exact moment in time, they are identical state spaces.
+
+16:46.600 --> 16:48.920
+But again, the state space is a coarse graining.
+
+16:49.460 --> 16:52.740
+It is a blurry grid we lay over a dynamic process.
+
+16:52.840 --> 16:53.240
+Exactly.
+
+16:53.400 --> 16:57.180
+Because when you look at the trajectory, the history, it's a totally different story.
+
+16:57.600 --> 17:01.280
+Company A spent 15 years slowly building that structure.
+
+17:01.640 --> 17:02.580
+They hired carefully.
+
+17:02.800 --> 17:04.460
+They navigated market crashes together.
+
+17:04.720 --> 17:06.620
+They built deep unspoken trust.
+
+17:07.060 --> 17:10.180
+The employees know how to cover for each other without looking at the rulebook.
+
+17:10.180 --> 17:13.720
+That is a trajectory of deep, tacit knowledge.
+
+17:14.200 --> 17:15.840
+And what about company B?
+
+17:16.680 --> 17:22.220
+Company B arrived at that exact same org chart because a private equity firm bought them out last week,
+
+17:22.700 --> 17:29.660
+fired half the staff, and forcefully instituted a new, rigid hierarchy overnight to match company A.
+
+17:29.780 --> 17:35.740
+If you are an investor or a consultant and you only look at the snapshot, you would value both companies equally.
+
+17:36.140 --> 17:38.260
+But what happens when a crisis hits?
+
+17:38.260 --> 17:48.420
+When the market shifts unexpectedly, company A adapts dynamically because their structure is supported by the unseen trajectory of trust and shared history.
+
+17:48.780 --> 17:49.380
+And company B?
+
+17:49.540 --> 17:58.140
+Company B instantly shatters into a million pieces because their structure is just a fragile, instantaneous state with no historical foundation to support it.
+
+17:58.140 --> 18:09.280
+This is why evaluating any system, whether it's a gas balloon, a biological organism, or a human institution, purely on its instantaneous state is mathematically and practically dangerous.
+
+18:09.480 --> 18:11.960
+So what does this all mean for you listening right now?
+
+18:12.060 --> 18:13.200
+Think about this in your own life.
+
+18:13.320 --> 18:14.800
+How often do we do this to each other?
+
+18:14.840 --> 18:15.340
+All the time.
+
+18:15.340 --> 18:18.860
+You judge a co-worker based on one bad presentation.
+
+18:19.420 --> 18:22.280
+You judge a relationship based on a single argument.
+
+18:22.940 --> 18:25.480
+You are taking the instantaneous evaluation map.
+
+18:25.840 --> 18:30.380
+You are collapsing a rich, causal history into a single point.
+
+18:30.500 --> 18:34.600
+And then trying to predict the future of that person based on one frame of a movie.
+
+18:35.040 --> 18:37.640
+It is a recipe for catastrophic misprediction.
+
+18:37.820 --> 18:38.340
+Really is.
+
+18:38.340 --> 18:44.500
+The text actually goes so far as to formally prove that state spaces do not objectively exist in the wild.
+
+18:44.660 --> 18:45.140
+Wait, really?
+
+18:45.380 --> 18:45.540
+Yeah.
+
+18:45.920 --> 18:49.660
+State spaces are, mathematically speaking, derived from trajectories.
+
+18:50.240 --> 18:51.180
+Reality is the movement.
+
+18:51.920 --> 18:58.140
+The state space is just the arbitrary blurry grid we mentally project onto the movement to make it easier to talk about.
+
+18:58.200 --> 19:02.460
+Which is the perfect bridge to our next major realization, segment three.
+
+19:02.460 --> 19:11.280
+Because if taking snapshots destroys causal history, hides latent dangers, and leads to terrible predictions, why is it our default mode of human thought?
+
+19:11.400 --> 19:13.120
+Why can't we just look at the flowing river?
+
+19:13.300 --> 19:13.640
+Exactly.
+
+19:13.820 --> 19:17.540
+Why do we constantly force reality into these tiny static boxes?
+
+19:17.880 --> 19:18.940
+Because we have to communicate.
+
+19:19.640 --> 19:25.300
+The transition from pure physical observation to human language creates our biggest cognitive blind spot.
+
+19:25.560 --> 19:25.900
+Language.
+
+19:26.520 --> 19:30.380
+So chapter three of the CPR framework is dedicated to the noun fallacy.
+
+19:30.380 --> 19:36.160
+It argues that human language is essentially a massive, flawed ontology machine.
+
+19:36.280 --> 19:37.600
+An ontology machine, yes.
+
+19:37.780 --> 19:41.840
+Meaning language literally constructs the reality we think we live in.
+
+19:42.260 --> 19:47.040
+To understand this, Flyxion connects the physics we just discussed directly to linguistics.
+
+19:47.720 --> 19:50.600
+In math, there is an operation called a label projection.
+
+19:50.760 --> 19:52.920
+Okay, walk me through this label projection.
+
+19:53.040 --> 19:58.620
+Imagine the vast, infinite, continuous space of all possible trajectories in the universe.
+
+19:58.620 --> 20:03.160
+Every movement, every flowing process, every subtle variation of history.
+
+20:03.360 --> 20:05.840
+We will call this infinite space gamma.
+
+20:06.140 --> 20:06.880
+Okay, gamma.
+
+20:07.040 --> 20:08.200
+I have gamma in my head.
+
+20:08.300 --> 20:11.980
+It is a swirling, infinite storm of raw, dynamic verbs.
+
+20:12.140 --> 20:14.680
+Now, human beings need to talk to each other about gamma.
+
+20:15.020 --> 20:15.200
+Yeah.
+
+20:15.300 --> 20:18.720
+But our mouths and our brains operate in a very slow, discrete bandwidth.
+
+20:19.120 --> 20:21.360
+We cannot transmit the infinite nuance of gamma.
+
+20:21.500 --> 20:21.780
+Right.
+
+20:21.880 --> 20:23.840
+We just don't have the time or the brain power.
+
+20:23.840 --> 20:25.580
+So, we perform a label projection.
+
+20:26.120 --> 20:31.580
+We map that infinite space down into a tiny, finite, discrete set of acoustic sounds and written symbols.
+
+20:31.960 --> 20:34.100
+We call this set of labels script O.
+
+20:34.760 --> 20:35.780
+These are our nouns.
+
+20:36.080 --> 20:42.380
+So, we take the infinite storm of gamma and we force it through a tiny fennel into the bucket of script O.
+
+20:42.580 --> 20:43.140
+Precisely.
+
+20:43.420 --> 20:48.320
+And this projection forces what the text calls a strict cardinality reduction.
+
+20:48.560 --> 20:49.120
+Cardinality.
+
+20:49.180 --> 20:51.420
+That just means the number of elements in a set, right?
+
+20:51.420 --> 21:02.260
+Yes. You are taking a set with infinite elements, all the possible unique histories of flowing water, and you are reducing its cardinality to a set of just one element, the noun river.
+
+21:02.600 --> 21:05.060
+You are shoving a universe into a shoebox.
+
+21:05.240 --> 21:06.980
+And grammar enforces this violently.
+
+21:07.460 --> 21:08.480
+Think about how we speak.
+
+21:09.020 --> 21:10.960
+Nouns are just so computationally easy.
+
+21:11.120 --> 21:11.700
+They are static.
+
+21:11.820 --> 21:12.420
+You can count them.
+
+21:12.480 --> 21:13.640
+You can say three apples.
+
+21:13.860 --> 21:14.080
+Right.
+
+21:14.080 --> 21:20.000
+You can reference them across time using pronouns like it or they, but verbs are slippery.
+
+21:20.740 --> 21:21.640
+Verbs demand time.
+
+21:21.740 --> 21:22.500
+They demand tense.
+
+21:22.660 --> 21:23.560
+They imply change.
+
+21:23.760 --> 21:29.600
+We are so grammatically terrified of motion that we routinely commit what linguists call nominalization.
+
+21:30.180 --> 21:34.620
+We take an active flowing process and we freeze it into a noun so we can handle it.
+
+21:34.860 --> 21:36.380
+The text uses great examples of this.
+
+21:36.460 --> 21:38.420
+We don't say, look at the waving of the water.
+
+21:38.560 --> 21:39.320
+Waving is a verb.
+
+21:39.520 --> 21:40.960
+It implies an ongoing action.
+
+21:40.960 --> 21:42.380
+We say, look at the wave.
+
+21:42.760 --> 21:45.260
+We turn the action into a static object.
+
+21:45.460 --> 21:45.880
+Exactly.
+
+21:46.460 --> 21:59.160
+We take the incredibly complex daily moment-to-moment trajectory of humans trying to organize a society, the verb governing, and we freeze it into the solid noun government.
+
+21:59.520 --> 22:03.200
+And then we get mad when the government doesn't act like a predictable object.
+
+22:03.660 --> 22:05.060
+We do the same thing in psychology.
+
+22:05.060 --> 22:14.260
+We take the dynamic, ever-shifting process of a brain interacting with its environment, cognizing, and we turn it into the static noun cognition.
+
+22:14.440 --> 22:19.740
+We treat cognition as if it is a physical thing you can hold in your hand and measure with a ruler.
+
+22:20.120 --> 22:27.940
+And this fear of verbs, this desperate need to shove everything into a noun's shoebox, leads directly to the core mathematical warning of this entire chapter.
+
+22:28.140 --> 22:30.840
+The noun fallacy theorem, theorem 3.1.
+
+22:30.840 --> 22:42.020
+The theorem states that when you collapse distinct, historically different trajectories into a single noun label, any causal reasoning you attempt to do using just that label becomes mathematically unreliable.
+
+22:42.260 --> 22:45.840
+Okay, let's slow down and really chew on this because it is the linchpin of the whole idea.
+
+22:46.040 --> 22:49.680
+We need to walk through the math example the text provides, the sine wave example.
+
+22:50.000 --> 22:50.440
+Let's do it.
+
+22:50.440 --> 22:55.060
+I want to sit a few minutes on this so the underlying mechanism is crystal clear for everyone listening.
+
+22:55.900 --> 22:59.760
+Imagine we are looking at two different physical trajectories, two different waves.
+
+23:00.000 --> 23:04.260
+The first one is a slow, gentle, rolling wave.
+
+23:05.200 --> 23:08.320
+Mathematically, it is described by the function sine of T.
+
+23:08.900 --> 23:09.420
+Got it.
+
+23:09.580 --> 23:10.860
+Slow, rolling wave.
+
+23:11.120 --> 23:11.680
+Sine of T.
+
+23:11.900 --> 23:13.900
+The second trajectory is a faster wave.
+
+23:14.480 --> 23:16.220
+It oscillates twice as fast.
+
+23:16.560 --> 23:18.380
+It's a choppy, rapid movement.
+
+23:19.160 --> 23:21.580
+Mathematically, this is the function sine of 2T.
+
+23:21.740 --> 23:23.820
+Okay, two very distinct processes.
+
+23:24.300 --> 23:27.200
+Very different histories, very different energetic outputs.
+
+23:27.480 --> 23:29.220
+Now, human language comes along.
+
+23:29.520 --> 23:31.960
+It looks at sine of T and it looks at sine of 2T.
+
+23:32.640 --> 23:36.980
+The human brain says, I don't have the bandwidth to describe the nuance of these continuous functions.
+
+23:37.520 --> 23:38.740
+They both just go up and down.
+
+23:38.740 --> 23:41.020
+So, language applies a label projection.
+
+23:41.520 --> 23:43.540
+It slaps the exact same noun on both of them.
+
+23:44.160 --> 23:44.640
+Oscillation.
+
+23:45.120 --> 23:45.800
+The shoebox.
+
+23:46.580 --> 23:50.560
+Both distinct trajectories are now trapped in the same shoebox labeled oscillation.
+
+23:50.760 --> 23:51.120
+Right.
+
+23:51.200 --> 23:53.480
+Now, here is where the causal math breaks down.
+
+23:54.360 --> 23:56.060
+Imagine a physicist comes into the room.
+
+23:56.520 --> 23:58.000
+They haven't seen the original waves.
+
+23:58.300 --> 23:59.880
+They only have access to your label.
+
+24:00.080 --> 24:02.080
+They just see the noun, oscillation.
+
+24:02.420 --> 24:04.460
+And they want to calculate the underlying physics.
+
+24:04.520 --> 24:07.780
+They ask, what is the initial velocity of this system at time zero?
+
+24:08.100 --> 24:09.460
+Okay, how do they figure that out?
+
+24:09.700 --> 24:12.660
+In physics, velocity is the derivative of position.
+
+24:12.660 --> 24:17.920
+If you know the specific function of the wave, you can take the derivative and find the velocity.
+
+24:18.320 --> 24:18.420
+Right.
+
+24:18.620 --> 24:19.100
+Calculus.
+
+24:19.280 --> 24:23.500
+For the slow wave, sine of T, the derivative is cosine of T.
+
+24:23.880 --> 24:26.000
+At time zero, cosine of zero is one.
+
+24:26.320 --> 24:27.360
+The velocity is one.
+
+24:27.480 --> 24:28.180
+Simple enough.
+
+24:28.400 --> 24:29.220
+Velocity is one.
+
+24:29.500 --> 24:31.900
+But what about the fast wave, sine of 2T?
+
+24:32.440 --> 24:36.200
+The derivative of sine of 2T is two times cosine of 2T.
+
+24:36.480 --> 24:38.640
+At time zero, that velocity is two.
+
+24:38.640 --> 24:42.800
+Ah, the velocities are completely different, because the trajectories are different.
+
+24:42.940 --> 24:43.280
+Exactly.
+
+24:43.860 --> 24:46.820
+But remember, our poor physicist only has the noun.
+
+24:47.240 --> 24:48.840
+They only have the word oscillation.
+
+24:49.260 --> 24:51.840
+They ask you, what is the derivative of oscillation?
+
+24:51.940 --> 24:52.940
+You can't answer that.
+
+24:53.000 --> 24:54.160
+It's mathematical nonsense.
+
+24:54.520 --> 24:56.000
+Oscillation doesn't have a derivative.
+
+24:56.340 --> 24:58.180
+You cannot do calculus on a noun.
+
+24:58.460 --> 24:59.720
+That is the noun fallacy.
+
+25:00.460 --> 25:03.700
+By forcing two distinct processes into one semantic label,
+
+25:04.120 --> 25:07.180
+you've destroyed the causal data needed to understand the system.
+
+25:07.180 --> 25:11.560
+Because sine of T and sine of 2T are entirely different energetic realities.
+
+25:11.780 --> 25:13.800
+But because we call them both oscillation,
+
+25:14.240 --> 25:17.560
+we trick ourselves into thinking they are the same thing,
+
+25:17.680 --> 25:20.420
+and we expect them to behave the same way causally.
+
+25:20.560 --> 25:21.760
+We do this constantly.
+
+25:22.060 --> 25:26.120
+We take two entirely different complex socioeconomic trajectories,
+
+25:26.340 --> 25:31.240
+and we slap the label inflation on both of them.
+
+25:31.320 --> 25:31.600
+Yes.
+
+25:31.760 --> 25:34.400
+And then politicians and economists sit around a table
+
+25:34.400 --> 25:37.140
+and try to do causal math on the noun inflation.
+
+25:37.680 --> 25:38.720
+How do we stop inflation?
+
+25:38.920 --> 25:41.340
+It's like asking, what is the derivative of oscillation?
+
+25:41.420 --> 25:41.980
+Where's inflation?
+
+25:42.700 --> 25:45.960
+The supply chain shock trajectory, or the monetary printing projector.
+
+25:46.200 --> 25:47.020
+You can't solve a noun.
+
+25:47.120 --> 25:48.900
+You have to solve the specific trajectory.
+
+25:49.460 --> 25:50.740
+Here's where it gets really interesting.
+
+25:51.260 --> 25:53.900
+Flyxion points out that this human grammatical flaw
+
+25:53.900 --> 25:56.060
+has just been accidentally uploaded
+
+25:56.060 --> 25:58.860
+to the most powerful technology we have ever created.
+
+25:58.860 --> 26:01.960
+Artificial intelligence, specifically large language models.
+
+26:02.260 --> 26:02.540
+Yes.
+
+26:02.700 --> 26:03.680
+I was waiting for this part.
+
+26:03.920 --> 26:05.460
+This section of the text is chilling.
+
+26:06.000 --> 26:08.940
+How exactly does an LLM like a supercomputer
+
+26:08.940 --> 26:11.320
+commit a grammatical noun fallacy?
+
+26:11.720 --> 26:13.720
+We have to look at the underlying architecture
+
+26:13.720 --> 26:16.140
+of a foundation model like ChatGPT.
+
+26:16.840 --> 26:18.180
+How does it understand words?
+
+26:18.780 --> 26:20.880
+It uses something called vector embeddings.
+
+26:21.220 --> 26:22.180
+Vector embeddings.
+
+26:22.360 --> 26:25.520
+The model trains on a massive corpus of human text.
+
+26:25.520 --> 26:28.720
+Text is just sequences of words over time.
+
+26:29.200 --> 26:31.300
+Text is a trajectory of human thought.
+
+26:31.580 --> 26:33.980
+A very rich, highly complex trajectory.
+
+26:34.340 --> 26:34.560
+Yes.
+
+26:35.200 --> 26:38.340
+But the AI cannot hold the entire infinite complexity
+
+26:38.340 --> 26:41.260
+of human history in its active memory at all times.
+
+26:41.720 --> 26:43.580
+It has to compress the data.
+
+26:43.820 --> 26:44.700
+So it projects it.
+
+26:44.800 --> 26:47.600
+It projects these vast historical text trajectories
+
+26:47.600 --> 26:49.920
+into a high-dimensional mathematical space.
+
+26:50.400 --> 26:52.040
+It creates an entity embedding.
+
+26:52.040 --> 26:54.920
+It maps a complex concept down to a single point,
+
+26:54.920 --> 26:57.120
+a coordinate in a multidimensional grid.
+
+26:57.200 --> 27:00.340
+Wait, it maps a complex trajectory down to a single point.
+
+27:01.020 --> 27:03.600
+That sounds exactly like the instantaneous evaluation map
+
+27:03.600 --> 27:05.600
+we talked about earlier, taking a snapshot.
+
+27:05.920 --> 27:08.220
+It is the exact same mathematical operation.
+
+27:08.380 --> 27:10.320
+The AI is performing a label projection.
+
+27:10.740 --> 27:12.680
+Let's say the AI reads a thousand different
+
+27:12.680 --> 27:14.260
+historical biographies of Napoleon.
+
+27:14.440 --> 27:16.760
+A thousand different trajectories of human interpretation.
+
+27:17.180 --> 27:18.900
+But to optimize its processing,
+
+27:18.900 --> 27:21.700
+it forces all of those diverse trajectories
+
+27:21.700 --> 27:25.720
+to collapse into a single embedding point labeled Napoleon.
+
+27:26.320 --> 27:29.000
+It puts all the biographies into the Napoleon shoebox.
+
+27:29.240 --> 27:29.440
+Yes.
+
+27:29.720 --> 27:31.900
+And here is where the hallucination happens.
+
+27:32.620 --> 27:37.300
+When you, the user, ask the AI a complex causal question
+
+27:37.300 --> 27:39.720
+about Napoleon, why did Napoleon do X?
+
+27:40.240 --> 27:45.180
+The AI does not retrieve the thousand different original trajectories.
+
+27:45.300 --> 27:45.940
+Those are gone.
+
+27:45.940 --> 27:49.460
+It only retrieves the single vector point, the fiber centroid,
+
+27:49.740 --> 27:53.240
+which is a mathematical average of all the data trapped inside that label.
+
+27:53.400 --> 27:54.940
+And an average is not reality.
+
+27:55.100 --> 27:56.860
+It's just a statistical blur.
+
+27:57.180 --> 27:57.580
+Exactly.
+
+27:58.000 --> 28:01.420
+When the AI attempts to generate a causal logical response
+
+28:01.420 --> 28:03.640
+based purely on that collapsed centroid point,
+
+28:04.120 --> 28:05.900
+it literally commits the noun fallacy.
+
+28:06.000 --> 28:08.900
+Because it can't tell which specific historical trajectory
+
+28:08.900 --> 28:10.940
+a piece of information originally came from,
+
+28:11.400 --> 28:13.840
+that context was destroyed by the embedding process.
+
+28:13.840 --> 28:16.100
+So the AI confidently outputs a sentence
+
+28:16.100 --> 28:18.840
+that sounds grammatically perfect, but is causally meaningless.
+
+28:19.120 --> 28:21.600
+Because it is reasoning from a statistical average
+
+28:21.600 --> 28:24.480
+that corresponds to no actual historical fact.
+
+28:25.060 --> 28:28.600
+We're literally building multi-billion dollar machines
+
+28:28.600 --> 28:31.560
+that hallucinate reality because we, humans,
+
+28:32.180 --> 28:34.700
+force them to inherit the structural flaws
+
+28:34.700 --> 28:36.620
+of our own noun-based grammar.
+
+28:36.900 --> 28:40.360
+We taught the machines to speak in snapshots rather than processes.
+
+28:40.360 --> 28:44.340
+It is a profound architectural critique of modern AI.
+
+28:44.940 --> 28:47.300
+So hearing all this, I have to ask the obvious question.
+
+28:47.900 --> 28:49.780
+If nouns are this mathematically dangerous,
+
+28:50.120 --> 28:53.100
+if they destroy causal history and make AI hallucinate,
+
+28:53.360 --> 28:56.100
+is the text saying we should just banish nouns entirely?
+
+28:56.320 --> 28:56.720
+No, no.
+
+28:56.760 --> 28:59.300
+Should we all start talking like the Ents from Lord of the Rings,
+
+28:59.460 --> 29:01.520
+taking five hours to say a single sentence
+
+29:01.520 --> 29:04.500
+because we have to describe every continuous verb and trajectory?
+
+29:04.840 --> 29:07.580
+No, the text is not advocating for the abolition of language.
+
+29:07.580 --> 29:12.300
+It introduces a vital caveat, the concept of safe label projections.
+
+29:12.360 --> 29:13.000
+Safe labels, okay.
+
+29:13.380 --> 29:15.040
+Nouns aren't inherently evil.
+
+29:15.500 --> 29:18.780
+They are just incredibly dangerous tools if you use them carelessly.
+
+29:19.640 --> 29:23.400
+A label is mathematically safe to use in a causal equation
+
+29:23.400 --> 29:26.800
+only if the specific property you are trying to measure
+
+29:26.800 --> 29:30.520
+remains absolutely identical across every single trajectory
+
+29:30.520 --> 29:32.880
+that is trapped inside that label shoebox.
+
+29:32.880 --> 29:35.300
+Okay, I need a concrete example of a safe label
+
+29:35.300 --> 29:38.100
+because right now I don't trust any noun.
+
+29:38.260 --> 29:38.680
+Fair enough.
+
+29:39.200 --> 29:42.820
+A perfect example of a safe label is the concept of total energy
+
+29:42.820 --> 29:45.620
+in a closed thermodynamic system.
+
+29:45.760 --> 29:46.740
+Okay, total energy.
+
+29:46.820 --> 29:49.800
+Imagine a sealed insulated box full of gas molecules.
+
+29:50.440 --> 29:52.720
+The individual trajectories of those billions of molecules
+
+29:52.720 --> 29:54.040
+are impossibly complex.
+
+29:54.380 --> 29:56.980
+They're constantly colliding, changing speed, changing direction.
+
+29:57.140 --> 29:59.940
+We could never map the full gamma space of their trajectories.
+
+29:59.940 --> 30:01.320
+Right, it's total chaos.
+
+30:01.680 --> 30:04.660
+But if we apply the label total energy to that box,
+
+30:04.800 --> 30:05.720
+it is a safe noun.
+
+30:06.000 --> 30:06.280
+Why?
+
+30:06.520 --> 30:08.060
+Because of the first law of thermodynamics,
+
+30:08.600 --> 30:09.540
+conservation of energy.
+
+30:10.120 --> 30:13.920
+No matter how wild and distinct the internal microscopic trajectories get,
+
+30:14.160 --> 30:16.260
+no matter how many times the molecules bounce around,
+
+30:16.480 --> 30:19.660
+the total sum of the energy in that closed box never changes.
+
+30:20.020 --> 30:21.700
+It is a constant invariant.
+
+30:21.840 --> 30:22.060
+Yes.
+
+30:22.280 --> 30:24.660
+So no matter which specific path the system takes,
+
+30:24.920 --> 30:26.080
+the answer to the question,
+
+30:26.240 --> 30:28.600
+what is the total energy, is exactly the same.
+
+30:28.600 --> 30:33.600
+Ah, the property is identical across the entire fiber of possibilities.
+
+30:34.440 --> 30:38.840
+Therefore, the noun total energy is safe to use in causal physics equations.
+
+30:39.120 --> 30:39.680
+Precisely.
+
+30:40.020 --> 30:43.300
+The noun fallacy only occurs when we make the lazy error
+
+30:43.300 --> 30:47.420
+of assuming a label is universally safe for all causal questions
+
+30:47.420 --> 30:48.880
+when it actually isn't.
+
+30:48.940 --> 30:52.420
+Like oscillation being an unsafe label for calculating velocity
+
+30:52.420 --> 30:57.000
+or inflation being an unsafe label for calculating economic policy.
+
+30:57.000 --> 30:57.400
+Exactly.
+
+30:58.020 --> 31:00.500
+Okay, let's take a deep breath and recap where we are
+
+31:00.500 --> 31:03.400
+because this is heavy, heavy machinery we are moving here.
+
+31:03.840 --> 31:06.800
+We started by shattering the illusion of static objects.
+
+31:06.960 --> 31:10.200
+We proved that everything from a desk to a human identity
+
+31:10.200 --> 31:12.860
+is actually a flowing, stabilized trajectory.
+
+31:12.860 --> 31:15.960
+Then we looked at how our addiction to taking snapshots,
+
+31:16.240 --> 31:17.620
+measuring instantaneous states,
+
+31:17.880 --> 31:20.060
+destroys the causal history needed to predict
+
+31:20.060 --> 31:21.840
+how a system will behave under stress.
+
+31:21.840 --> 31:25.520
+And then we realize that we are trapped in that snapshot mentality
+
+31:25.520 --> 31:27.600
+because our very language, our grammar,
+
+31:28.160 --> 31:31.460
+forces infinite verbs into static noun shoeboxes,
+
+31:31.580 --> 31:34.560
+leading us and our AI into the noun fallacy.
+
+31:34.700 --> 31:37.380
+Which brings us to the most radical conceptual shift
+
+31:37.380 --> 31:39.200
+in the entire CPR framework.
+
+31:39.360 --> 31:39.660
+Right.
+
+31:39.960 --> 31:44.040
+Because if we cannot rely on objects and we cannot rely on nouns,
+
+31:44.500 --> 31:46.880
+how do we make sense of reality at all?
+
+31:47.080 --> 31:48.980
+How is structure actually formed?
+
+31:48.980 --> 31:49.460
+Exactly.
+
+31:49.940 --> 31:51.980
+Let's flow into the next massive idea.
+
+31:52.660 --> 31:55.680
+The priority inversion, constraints before content.
+
+31:56.220 --> 31:59.940
+If the universe isn't built by piling little static objects together,
+
+32:00.080 --> 32:03.200
+like Lego bricks, how is structure actually formed?
+
+32:03.700 --> 32:05.200
+Why does a tree look like a tree?
+
+32:05.360 --> 32:07.300
+Why does a society take a certain shape?
+
+32:07.720 --> 32:11.240
+We have to stop looking at the stuff and start looking at the invisible boundaries.
+
+32:11.420 --> 32:13.140
+To appreciate the priority inversion,
+
+32:13.140 --> 32:15.920
+we have to reiterate the standard scientific view,
+
+32:16.060 --> 32:17.480
+which is entirely bottom up, right?
+
+32:17.580 --> 32:17.740
+Yes.
+
+32:17.940 --> 32:18.820
+Standard science says,
+
+32:18.920 --> 32:20.220
+first you have the entities.
+
+32:20.500 --> 32:22.800
+You have atoms or you have people or you have planets.
+
+32:23.160 --> 32:26.440
+The entities, the content, are the fundamental reality.
+
+32:27.100 --> 32:29.640
+Then, secondary to the entities, you have forces.
+
+32:30.060 --> 32:33.300
+You apply gravity or laws or constraints to the entities
+
+32:33.300 --> 32:34.900
+and you watch what happens to them.
+
+32:35.000 --> 32:36.740
+The stuff comes first, the rules come second.
+
+32:36.900 --> 32:37.160
+Yes.
+
+32:37.680 --> 32:39.900
+Flyxion proposes the absolute inverse of this.
+
+32:40.440 --> 32:44.780
+The priority inversion states that constraints are ontologically prior to contents.
+
+32:45.360 --> 32:47.720
+The rules exist before the stuff exists.
+
+32:48.120 --> 32:51.960
+I am going to ask you to say that again because my brain inherently rebels against it.
+
+32:52.140 --> 32:55.940
+How can a rule exist if there is no thing there to follow the rule?
+
+32:56.100 --> 32:58.160
+It is a massive philosophical flip.
+
+32:58.160 --> 33:00.280
+To build this mental sandbox,
+
+33:00.700 --> 33:04.760
+the text introduces a mathematical concept called the pre-semantic possibility space.
+
+33:05.340 --> 33:07.060
+It is denoted by the script letter U.
+
+33:07.360 --> 33:11.120
+Okay, let's build script U slowly for the listener because this can get abstract.
+
+33:11.340 --> 33:13.700
+Wait, so script U is just like everything.
+
+33:14.120 --> 33:17.700
+Imagine a void, but not a dark, empty room.
+
+33:17.920 --> 33:22.100
+Imagine an infinite background of pure, unstructured, logical possibility.
+
+33:22.740 --> 33:27.760
+Every single configuration of anything that could ever logically exist, all superimposed.
+
+33:27.760 --> 33:31.880
+There is no shape here, no topology, no physical laws, no time, no objects.
+
+33:31.960 --> 33:34.880
+It is a pure, unconstrained, mathematical void of potential.
+
+33:35.540 --> 33:36.160
+That is U.
+
+33:36.160 --> 33:41.320
+Okay, I am imagining a limitless, featureless ocean of infinite potential.
+
+33:41.620 --> 33:45.540
+Now, under this ocean of potential, we introduce the first actual piece of structure,
+
+33:46.280 --> 33:47.300
+the admissibility field.
+
+33:47.920 --> 33:48.420
+Script A.
+
+33:48.540 --> 33:49.040
+Script A.
+
+33:49.300 --> 33:51.060
+The admissibility field is not an object.
+
+33:51.340 --> 33:54.800
+It is a mathematical function that operates directly on the void of U.
+
+33:55.260 --> 33:56.020
+What does it do?
+
+33:56.200 --> 33:57.920
+How does a function operate on a void?
+
+33:57.920 --> 34:03.620
+It acts as an absolute binary filter, a universal bouncer at the club of reality.
+
+34:04.580 --> 34:10.080
+For every single theoretical point or path in that infinite possibility space, the admissibility
+
+34:10.080 --> 34:11.180
+field evaluates it.
+
+34:11.300 --> 34:12.160
+And what's the criteria?
+
+34:12.580 --> 34:17.740
+If that specific path violates a fundamental constraint, the function outputs a zero.
+
+34:18.080 --> 34:18.660
+It is forbidden.
+
+34:18.880 --> 34:19.600
+It cannot exist.
+
+34:19.860 --> 34:23.020
+If the path obeys the constraints, the function outputs a one.
+
+34:23.020 --> 34:23.980
+It is allowed.
+
+34:24.340 --> 34:29.200
+So, script A is just a giant grid of ones and zeros overlaying the infinite potential.
+
+34:29.700 --> 34:30.600
+Allowed or forbidden?
+
+34:30.940 --> 34:31.440
+Precisely.
+
+34:31.680 --> 34:34.500
+And here is the mind-blowing conclusion of the priority inversion.
+
+34:34.900 --> 34:36.440
+The stuff that we actually see in the universe.
+
+34:36.660 --> 34:39.460
+The stars, the chairs, the coffee cups, the human beings.
+
+34:39.640 --> 34:43.400
+All of that is what the text calls the content space, script X.
+
+34:43.400 --> 34:49.540
+And the content space is defined strictly and only as the region where the invisibility
+
+34:49.540 --> 34:50.760
+field equals one.
+
+34:50.980 --> 34:51.020
+Wait.
+
+34:51.740 --> 34:53.920
+The stuff doesn't create the shape of reality.
+
+34:54.120 --> 34:56.860
+The stuff is just the leftover residue of what wasn't forbidden.
+
+34:57.100 --> 35:02.880
+The geometry, the boundary, the very physical measure of our reality is entirely determined
+
+35:02.880 --> 35:04.180
+by the invisible constraints.
+
+35:04.740 --> 35:06.320
+The constraint creates the shape.
+
+35:06.640 --> 35:09.160
+The content just fills the allowed mold.
+
+35:09.160 --> 35:13.420
+There is an analogy we discussed before recording that I want to bring in here, drawn from a
+
+35:13.420 --> 35:14.900
+quote in the text about fences.
+
+35:15.820 --> 35:20.500
+I think it perfectly illustrates the foolishness of the bottom-up, object-first worldview.
+
+35:20.580 --> 35:21.480
+Oh, the wild horses.
+
+35:21.720 --> 35:21.940
+Yes.
+
+35:22.180 --> 35:25.700
+Imagine you are standing on the edge of a vast, flat, open plain.
+
+35:26.140 --> 35:30.500
+And out in the middle of the plain, you see a massive herd of wild horses.
+
+35:30.920 --> 35:31.740
+Okay, I see them.
+
+35:31.760 --> 35:33.680
+And you notice something incredibly strange.
+
+35:34.240 --> 35:37.420
+The herd of horses is shaped in a perfect, rigid circle.
+
+35:37.420 --> 35:42.480
+A classical scientist, someone addicted to the standard picture and the primality of
+
+35:42.480 --> 35:46.220
+objects, would walk up to the herd and begin studying the horses.
+
+35:46.760 --> 35:48.420
+They would measure the horse's legs.
+
+35:48.600 --> 35:49.920
+They would analyze their diets.
+
+35:50.100 --> 35:53.940
+They would study their complex herd dynamics and alpha-beta relationships.
+
+35:54.100 --> 35:55.220
+Right, focusing on the content.
+
+35:55.420 --> 36:00.620
+They would write a hundred papers trying to figure out what internal mechanism inside the
+
+36:00.620 --> 36:06.560
+horses is causing the content to magically organize itself into a perfect circle.
+
+36:06.560 --> 36:09.160
+And all of those papers would be fundamentally wrong.
+
+36:09.260 --> 36:11.320
+They would fail to understand the system entirely.
+
+36:11.500 --> 36:11.980
+Exactly.
+
+36:12.360 --> 36:18.800
+Because the reality is, there is an invisible, high-voltage, electrified, circular fence out
+
+36:18.800 --> 36:19.340
+on the plain.
+
+36:19.920 --> 36:21.820
+The horses are not trying to form a circle.
+
+36:22.120 --> 36:24.520
+The horses are just wandering completely randomly.
+
+36:24.780 --> 36:29.960
+But every time one of them walks too far outward, it hits the invisible fence, gets shocked,
+
+36:30.080 --> 36:30.800
+and turns back.
+
+36:30.920 --> 36:32.400
+The fence is the constraint.
+
+36:32.740 --> 36:33.980
+The admissibility field.
+
+36:33.980 --> 36:37.820
+Yes, the invisible fence dictates the entire macro shape of the herd.
+
+36:38.220 --> 36:42.960
+The horses, the content, are just the surviving trajectories that haven't hit a zero in the
+
+36:42.960 --> 36:43.800
+admissibility field.
+
+36:43.800 --> 36:49.500
+If you want to understand why the herd is a circle, you learn absolutely nothing by studying
+
+36:49.500 --> 36:49.960
+the horses.
+
+36:50.540 --> 36:52.640
+You have to study the invisible fence.
+
+36:53.460 --> 36:58.020
+This brings us to what Flyxion calls the ultimate inverse constraint problem.
+
+36:58.760 --> 37:01.440
+This is the grand challenge of modern science.
+
+37:01.440 --> 37:03.620
+The inverse constraint problem.
+
+37:03.940 --> 37:08.140
+We, as human observers, are trapped inside the content space.
+
+37:08.600 --> 37:10.800
+We only ever get to see the surviving trajectories.
+
+37:10.960 --> 37:11.920
+We only see the horses.
+
+37:12.260 --> 37:14.280
+We can not see the electrified fence directly.
+
+37:14.740 --> 37:17.360
+The constraints of the universe are invisible to our eyes.
+
+37:17.520 --> 37:21.960
+We are essentially living in Plato's cave, but instead of looking at shadows on the wall,
+
+37:22.100 --> 37:25.360
+we are looking at the horses and thinking they are the ultimate reality.
+
+37:25.360 --> 37:31.100
+So, the inverse constraint problem asks, given that we only see the content, how do we reverse
+
+37:31.100 --> 37:33.620
+engineer the invisible constraints that shaped it?
+
+37:33.960 --> 37:37.400
+We have to map the boundaries by watching where the trajectories bounce back.
+
+37:37.860 --> 37:42.940
+We have to watch the flow of reality and infer the shape of the invisible rocks creating
+
+37:42.940 --> 37:43.580
+the rapids.
+
+37:43.900 --> 37:47.380
+And this framework applies universally across every discipline.
+
+37:47.860 --> 37:52.660
+In evolutionary biology, the fence is the metabolic and environmental constraints that
+
+37:52.660 --> 37:54.120
+keep an organism from dying.
+
+37:54.480 --> 37:54.600
+Right.
+
+37:54.960 --> 37:58.420
+The shape of an animal isn't just a random collection of genetic Legos.
+
+37:58.540 --> 38:02.580
+It is the exact shape of the survivable constraint field it inhabits.
+
+38:02.720 --> 38:08.740
+In sociology and economics, the fence consists of the unspoken cultural norms, legal frameworks,
+
+38:08.740 --> 38:11.280
+and resource limits that constrain human behavior.
+
+38:11.280 --> 38:16.240
+In physics, the fence is the fundamental constants, the speed of light, the conservation of mass.
+
+38:16.500 --> 38:21.820
+We only ever see the moving content, but the invisible constraint is the actual author of reality.
+
+38:21.820 --> 38:25.000
+The priority inversion forces a massive paradigm shift.
+
+38:25.480 --> 38:28.780
+It tells us to stop agonizing over the taxonomy of objects.
+
+38:29.400 --> 38:33.480
+Stop looking at what is and start mapping the mathematical boundaries of what is permitted.
+
+38:33.680 --> 38:38.420
+Which leads directly into the operational practical side of this entire mathematical theory.
+
+38:38.860 --> 38:43.140
+Because once you map the boundaries of what is permitted, what are you supposed to do with that map?
+
+38:43.420 --> 38:47.300
+This is where we arrive at the final piece of the CPR triad.
+
+38:47.700 --> 38:50.380
+We have covered constraints and projection.
+
+38:50.380 --> 38:53.220
+Now we must discuss reachability.
+
+38:53.540 --> 38:55.260
+The final frontier of our deep dive.
+
+38:55.820 --> 38:56.440
+Reachability.
+
+38:57.060 --> 38:58.540
+The geometry of possibility.
+
+38:59.240 --> 39:05.000
+We've realized reality is not objects, but flowing trajectories bouncing off invisible constraints.
+
+39:05.200 --> 39:05.340
+Right.
+
+39:05.700 --> 39:11.320
+The next logical step for a human being is figuring out how to purposefully navigate within those constraints.
+
+39:12.120 --> 39:18.360
+Chapter 5 takes all this incredibly dense abstract math and makes it intensely intimately practical.
+
+39:18.360 --> 39:25.060
+In classical philosophy and in everyday language, we usually treat possibility as an abstract logical predicate.
+
+39:25.300 --> 39:26.080
+What do you mean by that?
+
+39:26.400 --> 39:28.600
+Something is either possible or it is impossible.
+
+39:29.020 --> 39:30.840
+A simple binary state, yes or no.
+
+39:31.220 --> 39:32.760
+I can fly to the moon or I cannot.
+
+39:33.100 --> 39:33.280
+Right.
+
+39:33.360 --> 39:34.940
+It's just an idea in our heads.
+
+39:34.940 --> 39:39.500
+But Slikshin argues mathematically that possibility is not an abstract logical predicate.
+
+39:39.940 --> 39:43.700
+Possibility is a literal, tangible, mathematical geometric shape.
+
+39:43.780 --> 39:44.740
+A geometric shape.
+
+39:45.020 --> 39:48.240
+And this shape is called a reachable set, denoted by the script letter R.
+
+39:48.580 --> 39:48.880
+Yes.
+
+39:49.680 --> 39:59.800
+The text defines the reachable set as the physical region of states that are accessible from a specific starting point, which we'll call x sub-zero over a given time horizon, T.
+
+39:59.800 --> 40:04.740
+And crucially, this region is strictly bounded by the admissibility field, script A.
+
+40:04.880 --> 40:05.300
+Exactly.
+
+40:05.460 --> 40:06.440
+Let's visualize this.
+
+40:06.940 --> 40:10.260
+The reachable set is not just a list of things I might do tomorrow.
+
+40:10.780 --> 40:21.200
+It is a literal topographical map of everywhere my current trajectory can possibly flow from where I am standing right now, given the specific invisible fences that surround me.
+
+40:21.320 --> 40:22.960
+It is the geometry of your future.
+
+40:23.060 --> 40:25.100
+And the geometry of that future is dynamic.
+
+40:25.680 --> 40:28.120
+It is governed by a crucial proof in the text.
+
+40:28.120 --> 40:30.760
+The reachability monotonicity theorem.
+
+40:31.100 --> 40:35.140
+Let's break that theorem down because it sounds intimidating, but the underlying logic is beautiful.
+
+40:35.360 --> 40:35.840
+Go for it.
+
+40:36.020 --> 40:40.260
+It proves that the size and shape of your reachable set is directly tied to the constraints.
+
+40:40.700 --> 40:46.680
+If you add a constraint to a system, if you build a new invisible fence, your reachable set strictly shrinks.
+
+40:46.920 --> 40:48.900
+The geometry of your possibility contracts.
+
+40:49.400 --> 40:50.640
+And the inverse is true.
+
+40:51.100 --> 40:56.500
+If you remove a constraint, if you tear down a fence, your reachable set expands.
+
+40:56.500 --> 41:02.560
+Possibility literally grows or shrinks in geometric space based on the admissibility field.
+
+41:02.760 --> 41:03.000
+Okay.
+
+41:03.140 --> 41:05.620
+I want to bring this entirely down to earth for the listener.
+
+41:06.340 --> 41:09.400
+Why should you care about the reachability monotonicity theorem?
+
+41:09.660 --> 41:13.040
+Because it applies to any complex system trying to change its state.
+
+41:13.180 --> 41:20.760
+Because whether you realize it or not, whether you know the math or not, you are struggling with reachability every single day of your life.
+
+41:20.760 --> 41:25.780
+Absolutely. Think about a CEO trying to change a toxic corporate culture.
+
+41:26.020 --> 41:27.400
+They usually try to change the objects.
+
+41:27.580 --> 41:28.440
+They fire some people.
+
+41:28.580 --> 41:29.500
+They hire new people.
+
+41:29.740 --> 41:30.980
+They write a new mission statement.
+
+41:31.140 --> 41:32.440
+They try to change the content.
+
+41:32.600 --> 41:33.100
+And it fails.
+
+41:33.860 --> 41:35.860
+Because they didn't alter the constraints.
+
+41:36.440 --> 41:42.460
+They didn't change the underlying incentive structures, the invisible fences that are actually dictated the trajectories of the employees.
+
+41:42.600 --> 41:44.780
+Or think about it on a deeply personal level.
+
+41:44.960 --> 41:47.860
+Trying to break a bad habit or learn a new skill.
+
+41:47.860 --> 41:52.100
+Yes. Let's say you want to stop checking your phone so much or you want to start exercising.
+
+41:52.320 --> 41:53.980
+People rely on willpower.
+
+41:54.420 --> 42:01.420
+Under the classical standard picture, we think of ourselves as static objects that can just choose to teleport to a new state.
+
+42:02.020 --> 42:06.700
+We take a mental snapshot of the person we want to be fit, focused, healthy.
+
+42:06.900 --> 42:11.720
+And we just try to force ourselves into that snapshot through sheer force of will.
+
+42:11.920 --> 42:16.660
+And that approach almost always fails because it ignores the trajectory and the constraints.
+
+42:16.660 --> 42:20.360
+It is an attempt to violate the geometry of possibility.
+
+42:21.020 --> 42:24.680
+Under the CPR framework, freedom and agency look completely different.
+
+42:25.260 --> 42:30.160
+Freedom isn't some abstract philosophical concept of making unconstrained choices in a void.
+
+42:30.360 --> 42:33.400
+No. In this theory, freedom is a geometric property.
+
+42:34.120 --> 42:42.980
+True agency is the ability to map your admissibility field and then actively alter the constraints around you to geometrically expand your reachable set.
+
+42:43.200 --> 42:44.760
+It's about designing your environment.
+
+42:44.760 --> 42:48.240
+If you want to change your habit, you don't stare at the goal and try harder.
+
+42:48.480 --> 42:51.740
+You look at the invisible fences holding your current trajectory in place.
+
+42:51.940 --> 42:54.880
+If you want to stop checking your phone, you don't use willpower.
+
+42:55.320 --> 42:57.520
+You put the phone in a lockbox in another room.
+
+42:57.960 --> 43:01.020
+You physically add a constraint that forbids the bad trajectory.
+
+43:01.400 --> 43:04.320
+If you want to exercise, you sleep in your gym clothes.
+
+43:04.860 --> 43:07.840
+You remove the friction constraints blocking the good trajectory.
+
+43:08.180 --> 43:10.140
+You're redesigning the field of play.
+
+43:10.140 --> 43:15.900
+You alter the topology of your environment to forcibly widen your reachability horizon.
+
+43:16.260 --> 43:18.060
+You aren't forcing an object to move.
+
+43:18.400 --> 43:21.100
+You are redirecting a river by moving the rocks.
+
+43:21.240 --> 43:24.140
+You literally change the shape of your possible future.
+
+43:24.340 --> 43:32.700
+When you truly internalize this, when you realize that reality is just trajectories bouncing off constraints, you stop being a victim of your environment.
+
+43:32.700 --> 43:37.580
+You transition from being a passive object to being an active designer of constraints.
+
+43:37.740 --> 43:41.920
+It is an incredibly empowering way to view human agency.
+
+43:42.260 --> 43:44.220
+It is a complete unified theory.
+
+43:44.420 --> 43:46.360
+Constraint, projection, reachability.
+
+43:46.760 --> 43:52.460
+From the formation of galaxies to the hallucination of AI algorithms to the daily habits of a human being.
+
+43:52.620 --> 43:54.660
+It is all the exact same geometry.
+
+43:54.840 --> 43:55.500
+It really is.
+
+43:55.500 --> 43:59.680
+Okay, let's take a final step back and look at the absolute mountain we just climbed.
+
+44:00.060 --> 44:02.260
+This has been a profound deep dive.
+
+44:02.380 --> 44:03.240
+We covered a lot of ground.
+
+44:03.640 --> 44:07.680
+We started by dissolving the comforting illusion of solid objects.
+
+44:08.320 --> 44:15.340
+We unlearned our evolutionary bias and realized that the universe is entirely made of flowing, stabilized trajectories.
+
+44:15.660 --> 44:20.060
+We examined the danger of the snapshot, the instantaneous evaluation map.
+
+44:20.580 --> 44:24.060
+We saw how measuring isolated states destroys causal history.
+
+44:24.060 --> 44:30.560
+And makes us blind to the true latent resilience or fragility of the systems around us.
+
+44:31.080 --> 44:32.600
+Then we confronted the noun fallacy.
+
+44:33.120 --> 44:39.280
+We saw how our grammar and the architecture of our artificial intelligence trap us into false causal reasoning.
+
+44:39.540 --> 44:48.400
+By projecting infinite beautiful processes into tiny discrete labels, we realized that you cannot calculate the derivative of an oscillation.
+
+44:48.580 --> 44:51.920
+We flipped our understanding of reality upside down with a priority inversion.
+
+44:51.920 --> 44:54.540
+We stopped looking at the horses and started looking at the fence.
+
+44:55.140 --> 44:59.580
+We realized that invisible mathematical constraints are the true authors of the universe.
+
+44:59.860 --> 45:02.940
+And the physical content is just the residue that survives the filter.
+
+45:03.340 --> 45:05.720
+And finally, we brought it all home with reachability.
+
+45:06.260 --> 45:17.540
+We viewed possibility not as a dream, but as a literal geometric space that we can navigate, expand, and contract by actively managing the constraints in our lives.
+
+45:17.540 --> 45:21.920
+It certainly changes how you look at a coffee cup or a river or a corporation.
+
+45:22.160 --> 45:23.680
+It changes how you look at everything.
+
+45:23.960 --> 45:25.300
+It changes how you look at yourself.
+
+45:25.660 --> 45:31.200
+And I want to leave you, the listener, with a final lingering thought built upon all of this.
+
+45:31.520 --> 45:38.680
+We started this whole conversation by talking about the false comfort of a medical x-ray, the desire for a clean, binary snapshot.
+
+45:39.320 --> 45:42.360
+Well, what about the psychological snapshots you take of yourself?
+
+45:42.440 --> 45:44.520
+The labels we project onto our own identities.
+
+45:44.520 --> 45:49.120
+Exactly. I am an introvert. I am not good at math. I am an anxious person.
+
+45:49.680 --> 46:00.180
+If everything in the universe, including your personality, your concepts, your very identity, is not a static object, but a stabilized trajectory held in place by invisible constraints.
+
+46:00.360 --> 46:03.900
+What happens when the constraints holding your personal labels together suddenly shift?
+
+46:03.900 --> 46:10.560
+When your environment changes, or you choose to build a new fence, are you an immovable object trapped in a noun?
+
+46:10.980 --> 46:17.140
+Or are you just a highly resilient flowing process, waiting for the chance to flow into a newly reachable geometry?
+
+46:17.840 --> 46:20.000
+Thank you so much for joining us on this deep dive.
+
+46:20.160 --> 46:23.380
+Go out there, look at the world, and question every noun you encounter today.
+
+46:23.760 --> 46:24.500
+Go out there!
+
+46:24.860 --> 46:25.060
+Go out there!
+
+46:25.140 --> 46:26.060
+Go out there!
+
+46:26.560 --> 46:26.760
+Go out there!
+
+46:27.260 --> 46:27.580
+Go out there!
+
+46:27.800 --> 46:27.860
+Go out there!
+
+46:28.000 --> 46:28.420
+Go out there!
+
+46:28.540 --> 46:28.980
+Go out there!
+
+46:29.120 --> 46:30.080
+Go out there!
+
+46:30.320 --> 46:31.000
+Go out there!
+
+46:31.040 --> 46:32.040
+Go out there!
+
+46:32.480 --> 46:33.140
+Go out there!
+
+46:33.420 --> 46:34.720
+I'll see you next time!
+
+46:35.840 --> 46:36.100
+Go out!
+
+46:36.900 --> 46:37.420
+Go out there!
+
+46:37.420 --> 46:38.060
+Go out there!
+
+46:38.060 --> 46:39.240
+Go out there!
+
+46:39.660 --> 46:40.980
+Go out there!
+
+46:41.200 --> 46:41.940
+Go out there!
+
+46:41.940 --> 46:42.200
+Go out there!
+
+46:42.440 --> 46:43.060
+Go out there!
+
+46:43.340 --> 46:43.480
+Go out there!
+
+46:43.880 --> 46:44.140
+Go out there!
+
+46:44.660 --> 46:45.240
+Go out there!
+
+46:45.480 --> 46:46.880
+Go out there!
+
+46:46.880 --> 46:47.040
+Go out there!
+
+46:47.500 --> 46:48.480
+Go out there!
+
+46:48.880 --> 46:49.780
+Go out there!
+
+46:49.780 --> 46:50.380
+Go out there!
+
+46:50.600 --> 46:51.320
+In you Environment go out there!
+
+46:51.320 --> 46:51.640
+Go out there!
+
+46:52.140 --> 46:52.620
+Go out there!
+

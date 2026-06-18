@@ -1,0 +1,8 @@
+{
+  "max_loss": 1,
+  "must_preserve": [
+    "memory is not storage"
+  ],
+  "denied_ops": ["delete"],
+  "note": "max_loss=1 allows transcription with minor loss, but refuses destructive summarization. must_preserve guards the core memory/storage distinction at all times."
+}

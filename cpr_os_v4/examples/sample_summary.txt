@@ -1,0 +1,4 @@
+Memory is storage.
+Representations describe things.
+Projection summarizes content.
+Repair fixes errors.

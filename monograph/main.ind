@@ -1,0 +1,283 @@
+\begin{theindex}
+\indexsectionhead{Symbols}
+  \item [\dotfill 23
+
+  \indexspace
+\indexsectionhead{A}
+  \item active memory set\dotfill 148
+  \item actual trajectory\dotfill 119
+  \item adjacency matrix\dotfill 34
+  \item admissibility auditor\dotfill 209
+  \item admissibility barrier potential\dotfill 145
+  \item admissibility field\dotfill 17, 197
+  \item admissibility horizon\dotfill 74
+  \item admissibility manifold\dotfill 73
+  \item admissibility relation\dotfill 33
+  \item admissibility set\dotfill 343
+  \item admissibility-preserving\dotfill 348
+  \item admissible\dotfill 343
+  \item agent-indexed reachable set\dotfill 21
+  \item algebraic connectivity\dotfill 50
+  \item ambiguity degree\dotfill 172
+  \item anthropic admissibility field\dotfill 285
+  \item asymptotically stable\dotfill 47
+
+  \indexspace
+\indexsectionhead{B}
+  \item base space\dotfill 57
+  \item belief manifold\dotfill 139
+  \item belief rigidity\dotfill 140
+  \item belief state\dotfill 139
+  \item belief trajectory\dotfill 143
+  \item boundary pressure coefficient\dotfill 65
+
+  \indexspace
+\indexsectionhead{C}
+  \item capacity field\dotfill 343
+  \item capacity transport equation\dotfill 263
+  \item category\dotfill 53
+  \item CLIO intelligence\dotfill 348
+  \item CLIO projection\dotfill 347
+  \item cognitive reachability graph\dotfill 155
+  \item colimit\dotfill 55
+  \item collapse mixing field\dotfill 348
+  \item collapses\dotfill 348
+  \item collective admissibility\dotfill 205
+  \item collective belief manifold\dotfill 237
+  \item collectively stable\dotfill 203
+  \item common ground\dotfill 189
+  \item compressed-indistinguishable\dotfill 124
+  \item compression operator\dotfill 101
+  \item compression ratio\dotfill 102
+  \item computation state space\dotfill 197
+  \item conscious\dotfill 155
+  \item constrained inference action\dotfill 143
+  \item constraint field\dotfill 7
+  \item constraint fields\dotfill 7
+  \item constraint potential\dotfill 143
+  \item constraint-preserving architecture\dotfill 201
+  \item content space\dotfill 18
+  \item contextualised fiber\dotfill 136
+  \item continuation distribution\dotfill 75
+  \item contraction mapping\dotfill 159
+  \item coordination cost\dotfill 255
+  \item counterfactual trajectory\dotfill 119
+  \item CPA\dotfill 201
+  \item cumulative reachable set\dotfill 22
+
+  \indexspace
+\indexsectionhead{D}
+  \item deadlock\dotfill 204
+  \item decaying higher-order interactions\dotfill 113
+  \item Disease\dotfill 218
+  \item distinction\dotfill 25
+  \item distinction count\dotfill 26
+  \item distinction-centred\dotfill 207
+  \item Distinction-centred computation\dotfill 207
+  \item distinction-sensitive reachability volume\dotfill 313
+  \item distinctions\dotfill 25
+  \item divergence depth\dotfill 120
+  \item document constraint graph\dotfill 191
+  \item document geometry distance\dotfill 191
+  \item dogmatic\dotfill 141
+  \item dynamic depletion coefficient\dotfill 65
+
+  \indexspace
+\indexsectionhead{E}
+  \item emergent intelligence\dotfill 227
+  \item entropy field\dotfill 271
+  \item entropy field equation\dotfill 271
+  \item epistemic admissibility field\dotfill 140
+  \item error-correcting code\dotfill 211
+  \item exponential moving average\dotfill 148
+
+  \indexspace
+\indexsectionhead{F}
+  \item fading memory\dotfill 114
+  \item fiber\dotfill 57, 347
+  \item fiber bundle\dotfill 57
+  \item field strain\dotfill 279
+  \item filtration\dotfill 39
+  \item Fisher information metric\dotfill 42
+  \item forgetting operator\dotfill 127
+  \item forgetting rate\dotfill 147
+  \item forward model\dotfill 86
+  \item foundation model\dotfill 293
+  \item functor\dotfill 53
+
+  \indexspace
+\indexsectionhead{G}
+  \item general intelligence\dotfill 307
+  \item genetic degeneracy\dotfill 231
+  \item genotype-phenotype map\dotfill 231
+  \item governance system\dotfill 253
+  \item graded admissibility field\dotfill 19
+  \item graph Laplacian\dotfill 50
+
+  \indexspace
+\indexsectionhead{H}
+  \item Hilbert space\dotfill 37
+  \item history space\dotfill 101
+  \item Homeostasis\dotfill 218
+  \item horizontal space\dotfill 85
+
+  \indexspace
+\indexsectionhead{I}
+  \item indexed\dotfill 331
+  \item indistinguishability class\dotfill 124
+  \item input intensity\dotfill 147
+  \item instantaneous evaluation map\dotfill 9
+  \item integral curve\dotfill 45
+  \item invariant core\dotfill 322
+  \item inverse curvature problem\dotfill 86
+  \item inverse problem\dotfill 85
+
+  \indexspace
+\indexsectionhead{K}
+  \item keystone species\dotfill 225
+
+  \indexspace
+\indexsectionhead{L}
+  \item label projection\dotfill 13
+  \item Lamphrodyne relaxation\dotfill 279
+  \item lamphrodyne relaxation\dotfill 345
+  \item landmark signature\dotfill 185
+  \item linguistic residue\dotfill 187
+  \item Lipschitz stable\dotfill 113
+  \item local continuation distribution\dotfill 73
+  \item locally asymptotically stable\dotfill 252
+  \item Lyapunov function\dotfill 47
+  \item Lyapunov stable\dotfill 47
+
+  \indexspace
+\indexsectionhead{M}
+  \item maintains personal identity\dotfill 160
+  \item Markov blanket\dotfill 199
+  \item meaning\dotfill 171
+  \item measure-non-decreasing\dotfill 244
+  \item memory field\dotfill 147
+  \item memory system\dotfill 117
+  \item metabolic closure\dotfill 217
+  \item minimal repair\dotfill 245
+  \item minimal sufficient compression\dotfill 106
+  \item minimum singular value\dotfill 93
+  \item minimum-error reconstruction\dotfill 109
+  \item mixed vertical-horizontal curvature\dotfill 85
+  \item mutually compatible\dotfill 203
+  \item mutually reachable\dotfill 35
+
+  \indexspace
+\indexsectionhead{N}
+  \item Nagumo condition\dotfill 45
+  \item natural transformation\dotfill 54
+  \item Noun Fallacy\dotfill 13
+
+  \indexspace
+\indexsectionhead{O}
+  \item object\dotfill 6
+  \item object labels\dotfill 13
+  \item objects\dotfill 5
+  \item obligation field\dotfill 343
+  \item observationally equivalent at $t$\dotfill 11
+  \item operationally impossible\dotfill 23
+  \item operationally possible\dotfill 22
+
+  \indexspace
+\indexsectionhead{P}
+  \item perceptual system\dotfill 135
+  \item perfect reconstruction\dotfill 109
+  \item plenum\dotfill 205
+  \item population state space\dotfill 229
+  \item pre-semantic possibility space\dotfill 17
+  \item probability space\dotfill 37
+  \item product admissibility relation\dotfill 35
+  \item projected curvature\dotfill 85
+  \item projection\dotfill 57
+  \item projection failure\dotfill 183
+  \item projection information entropy\dotfill 58
+
+  \indexspace
+\indexsectionhead{Q}
+  \item query-intervention class\dotfill 23
+
+  \indexspace
+\indexsectionhead{R}
+  \item radical repair\dotfill 245
+  \item reachability\dotfill 21
+  \item reachability centrality\dotfill 51
+  \item reachability deficit\dotfill 243
+  \item reachability frontier\dotfill 61
+  \item reachability geometry\dotfill 7
+  \item reachability matrix\dotfill 34
+  \item reachability volume\dotfill 61, 344
+  \item reachability-relevant\dotfill 26
+  \item reachable set\dotfill 7, 21, 344
+  \item reconstruction operator\dotfill 109, 348
+  \item reconstruction problem\dotfill 93
+  \item regularised\dotfill 160
+  \item Repair\dotfill 243
+  \item repair algebra\dotfill 247
+  \item repair fixed point\dotfill 251
+  \item repair operator\dotfill 243
+  \item repair orbit\dotfill 251
+  \item representational mixing\dotfill 83
+  \item resilience margin\dotfill 258
+  \item retrieval set\dotfill 151, 351
+  \item Riemann curvature tensor\dotfill 79
+  \item RSVP triple\dotfill 343
+
+  \indexspace
+\indexsectionhead{S}
+  \item safe\dotfill 303
+  \item safe for a functional\dotfill 15
+  \item scalar capacity field\dotfill 263
+  \item section\dotfill 58
+  \item sectional curvature\dotfill 79
+  \item self-model fixed point\dotfill 159
+  \item self-model update map\dotfill 159
+  \item semantic content\dotfill 171
+  \item semantic density\dotfill 188
+  \item semantic reachability distance\dotfill 179
+  \item semantic reachability ratio\dotfill 175
+  \item semantically degenerate\dotfill 172
+  \item small coupling condition\dotfill 335
+  \item spreading activation\dotfill 151
+  \item stable semantic category\dotfill 175
+  \item state space\dotfill 33
+  \item statistical manifold\dotfill 41
+  \item strongly connected components\dotfill 35
+  \item structural landmarks\dotfill 185
+  \item structurally stable\dotfill 114
+  \item sufficient\dotfill 105
+  \item synthetic cognitive agent\dotfill 163
+  \item system health\dotfill 345
+
+  \indexspace
+\indexsectionhead{T}
+  \item Tikhonov-regularised reconstruction\dotfill 95
+  \item time-dependent admissibility indicator\dotfill 65
+  \item token-level admissibility checker\dotfill 202
+  \item topological entropy\dotfill 63
+  \item topological trap\dotfill 269
+  \item total space\dotfill 57
+  \item trace\dotfill 6
+  \item Trajectories\dotfill 5
+  \item trajectory\dotfill 6
+  \item transport field\dotfill 267, 343
+  \item transport field equation\dotfill 267
+
+  \indexspace
+\indexsectionhead{U}
+  \item unconscious\dotfill 156
+  \item uniform metric\dotfill 101
+
+  \indexspace
+\indexsectionhead{V}
+  \item vector field\dotfill 45
+  \item vertical space\dotfill 85
+
+  \indexspace
+\indexsectionhead{W}
+  \item weighted admissibility graph\dotfill 49
+
+\end{theindex}

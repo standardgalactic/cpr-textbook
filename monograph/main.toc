@@ -1,0 +1,571 @@
+\contentsline {chapter}{Preface}{v}{chapter*.1}%
+\contentsline {chapter}{Notation and Conventions}{ix}{chapter*.2}%
+\contentsline {part}{I\hspace {1em}The Constraint View of Reality}{1}{part.1}%
+\contentsline {chapter}{\numberline {1}Why Objects Are Not Fundamental}{5}{chapter.1}%
+\contentsline {section}{\numberline {1.1}The Standard Picture and Its Difficulties}{5}{section.1.1}%
+\contentsline {section}{\numberline {1.2}Trajectories as Primary}{6}{section.1.2}%
+\contentsline {section}{\numberline {1.3}The Noun Fallacy (Preview)}{6}{section.1.3}%
+\contentsline {section}{\numberline {1.4}Constraint Fields and the Shape of the Possible}{7}{section.1.4}%
+\contentsline {section}{\numberline {1.5}Summary}{7}{section.1.5}%
+\contentsline {chapter}{\numberline {2}Histories, Trajectories, and Processes}{9}{chapter.2}%
+\contentsline {section}{\numberline {2.1}The Instantaneous Evaluation Map}{9}{section.2.1}%
+\contentsline {section}{\numberline {2.2}The Trajectory Primacy Proposition}{9}{section.2.2}%
+\contentsline {section}{\numberline {2.3}The Recovery Asymmetry}{10}{section.2.3}%
+\contentsline {paragraph}{Velocity.}{10}{section.2.3}%
+\contentsline {paragraph}{History.}{10}{section.2.3}%
+\contentsline {paragraph}{Constraints.}{11}{section.2.3}%
+\contentsline {section}{\numberline {2.4}Processes in Science: Three Case Studies}{11}{section.2.4}%
+\contentsline {subsection}{\numberline {2.4.1}Thermodynamics and Irreversibility}{11}{subsection.2.4.1}%
+\contentsline {subsection}{\numberline {2.4.2}Developmental Biology}{11}{subsection.2.4.2}%
+\contentsline {subsection}{\numberline {2.4.3}Institutional History}{11}{subsection.2.4.3}%
+\contentsline {section}{\numberline {2.5}Formal Reconstruction of State Spaces}{11}{section.2.5}%
+\contentsline {section}{\numberline {2.6}Summary}{11}{section.2.6}%
+\contentsline {chapter}{\numberline {3}The Noun Fallacy}{13}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Projection Operators and Object Labels}{13}{section.3.1}%
+\contentsline {section}{\numberline {3.2}The Noun Fallacy Theorem}{13}{section.3.2}%
+\contentsline {section}{\numberline {3.3}The Grammatical Mechanism}{14}{section.3.3}%
+\contentsline {section}{\numberline {3.4}Instances Across Disciplines}{15}{section.3.4}%
+\contentsline {subsection}{\numberline {3.4.1}Physics: Particle vs.\ Field}{15}{subsection.3.4.1}%
+\contentsline {subsection}{\numberline {3.4.2}Cognitive Science: The Self}{15}{subsection.3.4.2}%
+\contentsline {subsection}{\numberline {3.4.3}Economics: The Market}{15}{subsection.3.4.3}%
+\contentsline {subsection}{\numberline {3.4.4}AI: Entity Embeddings}{15}{subsection.3.4.4}%
+\contentsline {section}{\numberline {3.5}Conditions for Safe Nominalisation}{15}{section.3.5}%
+\contentsline {section}{\numberline {3.6}Summary}{16}{section.3.6}%
+\contentsline {chapter}{\numberline {4}Constraints Before Contents}{17}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Admissibility as Prior Structure}{17}{section.4.1}%
+\contentsline {section}{\numberline {4.2}The Constraint Priority Lemma}{18}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Graded Admissibility}{19}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Constraint Inversion and Reconstruction}{19}{section.4.4}%
+\contentsline {section}{\numberline {4.5}Summary}{19}{section.4.5}%
+\contentsline {chapter}{\numberline {5}Reachability as a Primitive}{21}{chapter.5}%
+\contentsline {section}{\numberline {5.1}The Reachable Set}{21}{section.5.1}%
+\contentsline {section}{\numberline {5.2}The Reachability Monotonicity Theorem}{22}{section.5.2}%
+\contentsline {section}{\numberline {5.3}Reachability as Operationalised Possibility}{22}{section.5.3}%
+\contentsline {section}{\numberline {5.4}Reachability and Curvature}{23}{section.5.4}%
+\contentsline {section}{\numberline {5.5}The Reachability Determines Representation Conjecture}{23}{section.5.5}%
+\contentsline {section}{\numberline {5.6}Summary}{24}{section.5.6}%
+\contentsline {chapter}{\numberline {6}Distinctions and Non-Equivalence}{25}{chapter.6}%
+\contentsline {section}{\numberline {6.1}Distinctions and Projections}{25}{section.6.1}%
+\contentsline {section}{\numberline {6.2}Reachability-Relevant Distinctions}{26}{section.6.2}%
+\contentsline {section}{\numberline {6.3}The Distinction Count and Information Content}{26}{section.6.3}%
+\contentsline {section}{\numberline {6.4}Meaning as Preserved Non-Equivalence}{27}{section.6.4}%
+\contentsline {section}{\numberline {6.5}Toward the Master Theorem}{27}{section.6.5}%
+\contentsline {section}{\numberline {6.6}Summary}{27}{section.6.6}%
+\contentsline {part}{II\hspace {1em}Mathematical Foundations}{29}{part.2}%
+\contentsline {chapter}{\numberline {7}Sets, Relations, and State Spaces}{33}{chapter.7}%
+\contentsline {section}{\numberline {7.1}State Spaces and Admissibility Relations}{33}{section.7.1}%
+\contentsline {section}{\numberline {7.2}The Relation-to-Graph Lemma}{33}{section.7.2}%
+\contentsline {section}{\numberline {7.3}Reachability as Transitive Closure}{34}{section.7.3}%
+\contentsline {section}{\numberline {7.4}Strongly Connected Components}{35}{section.7.4}%
+\contentsline {section}{\numberline {7.5}Products and Parallel Composition}{35}{section.7.5}%
+\contentsline {chapter}{\numberline {8}Probability and Measure}{37}{chapter.8}%
+\contentsline {section}{\numberline {8.1}Probability Spaces and Random Variables}{37}{section.8.1}%
+\contentsline {section}{\numberline {8.2}Conditional Expectation as Orthogonal Projection}{37}{section.8.2}%
+\contentsline {section}{\numberline {8.3}Interpretation: Information and Constraint}{38}{section.8.3}%
+\contentsline {section}{\numberline {8.4}Tower Property as Constraint Composition}{38}{section.8.4}%
+\contentsline {section}{\numberline {8.5}Filtrations and the Geometry of Time}{39}{section.8.5}%
+\contentsline {chapter}{\numberline {9}Information Geometry}{41}{chapter.9}%
+\contentsline {section}{\numberline {9.1}Statistical Manifolds}{41}{section.9.1}%
+\contentsline {section}{\numberline {9.2}The Fisher Metric Derivation}{41}{section.9.2}%
+\contentsline {section}{\numberline {9.3}Properties of the Fisher Metric}{42}{section.9.3}%
+\contentsline {section}{\numberline {9.4}Geodesics and Admissibility Curvature}{43}{section.9.4}%
+\contentsline {chapter}{\numberline {10}Dynamical Systems}{45}{chapter.10}%
+\contentsline {section}{\numberline {10.1}Vector Fields and Integral Curves}{45}{section.10.1}%
+\contentsline {section}{\numberline {10.2}Flow Existence under Admissibility Constraints}{45}{section.10.2}%
+\contentsline {section}{\numberline {10.3}The Flow Map and Reachability}{46}{section.10.3}%
+\contentsline {section}{\numberline {10.4}Stability and Attractors}{47}{section.10.4}%
+\contentsline {section}{\numberline {10.5}Summary}{47}{section.10.5}%
+\contentsline {chapter}{\numberline {11}Graphs and Networks}{49}{chapter.11}%
+\contentsline {section}{\numberline {11.1}Weighted Admissibility}{49}{section.11.1}%
+\contentsline {section}{\numberline {11.2}Reachability as Transitive Closure}{49}{section.11.2}%
+\contentsline {section}{\numberline {11.3}Spectral Reachability}{50}{section.11.3}%
+\contentsline {section}{\numberline {11.4}Random Walks and Admissibility Diffusion}{50}{section.11.4}%
+\contentsline {section}{\numberline {11.5}Reachability and Centrality}{50}{section.11.5}%
+\contentsline {chapter}{\numberline {12}Categories and Functors}{53}{chapter.12}%
+\contentsline {section}{\numberline {12.1}Categories}{53}{section.12.1}%
+\contentsline {section}{\numberline {12.2}Functors}{53}{section.12.2}%
+\contentsline {section}{\numberline {12.3}The Gesture-to-Symbol Functor}{54}{section.12.3}%
+\contentsline {section}{\numberline {12.4}Natural Transformations}{54}{section.12.4}%
+\contentsline {section}{\numberline {12.5}Colimits and Collective Admissibility}{55}{section.12.5}%
+\contentsline {chapter}{\numberline {13}Fiber Bundles and Projection}{57}{chapter.13}%
+\contentsline {section}{\numberline {13.1}Fiber Bundles}{57}{section.13.1}%
+\contentsline {section}{\numberline {13.2}Fiber Volume and Information Entropy}{57}{section.13.2}%
+\contentsline {section}{\numberline {13.3}Sections and Trivialisation}{58}{section.13.3}%
+\contentsline {section}{\numberline {13.4}The Hopf Fibration and Semantic Curvature}{58}{section.13.4}%
+\contentsline {section}{\numberline {13.5}Summary}{59}{section.13.5}%
+\contentsline {chapter}{\numberline {14}Reachability Geometry}{61}{chapter.14}%
+\contentsline {section}{\numberline {14.1}The Reachability Volume}{61}{section.14.1}%
+\contentsline {section}{\numberline {14.2}Boundary and Interior of the Reachable Set}{61}{section.14.2}%
+\contentsline {section}{\numberline {14.3}Curvature of the Reachable Set}{62}{section.14.3}%
+\contentsline {section}{\numberline {14.4}The Volume-Entropy Formula}{62}{section.14.4}%
+\contentsline {section}{\numberline {14.5}Reachability and Entropy}{63}{section.14.5}%
+\contentsline {chapter}{\numberline {15}Constraint Fields}{65}{chapter.15}%
+\contentsline {section}{\numberline {15.1}The Admissibility Field as a Level Set}{65}{section.15.1}%
+\contentsline {section}{\numberline {15.2}The Level-Set Equation}{66}{section.15.2}%
+\contentsline {section}{\numberline {15.3}Conservation Form and RSVP Coupling}{66}{section.15.3}%
+\contentsline {section}{\numberline {15.4}Worked Example: Thermal Relaxation}{67}{section.15.4}%
+\contentsline {section}{\numberline {15.5}Summary}{67}{section.15.5}%
+\contentsline {part}{III\hspace {1em}Admissibility Geometry}{69}{part.3}%
+\contentsline {chapter}{\numberline {16}Admissibility Manifolds}{73}{chapter.16}%
+\contentsline {section}{\numberline {16.1}Chart Construction via Continuation Distributions}{73}{section.16.1}%
+\contentsline {section}{\numberline {16.2}The Metric and Connection}{73}{section.16.2}%
+\contentsline {section}{\numberline {16.3}Completeness and Boundary}{74}{section.16.3}%
+\contentsline {chapter}{\numberline {17}Fisher Geometry}{75}{chapter.17}%
+\contentsline {section}{\numberline {17.1}Continuation Distributions}{75}{section.17.1}%
+\contentsline {section}{\numberline {17.2}The Fisher Degeneracy Theorem}{75}{section.17.2}%
+\contentsline {section}{\numberline {17.3}Degeneracy and Projection Collapse}{76}{section.17.3}%
+\contentsline {section}{\numberline {17.4}The Admissibility Metric in RSVP}{76}{section.17.4}%
+\contentsline {chapter}{\numberline {18}Semantic Curvature}{79}{chapter.18}%
+\contentsline {section}{\numberline {18.1}Sectional Curvature of Admissibility Geodesics}{79}{section.18.1}%
+\contentsline {section}{\numberline {18.2}Positive Curvature and Semantic Compression}{80}{section.18.2}%
+\contentsline {section}{\numberline {18.3}Curvature Bounds and Projection Collapse}{80}{section.18.3}%
+\contentsline {chapter}{\numberline {19}Projection Collapse}{83}{chapter.19}%
+\contentsline {section}{\numberline {19.1}Representational Mixing}{83}{section.19.1}%
+\contentsline {section}{\numberline {19.2}The Projection-Collapse Principle}{83}{section.19.2}%
+\contentsline {section}{\numberline {19.3}Applications}{84}{section.19.3}%
+\contentsline {paragraph}{LLMs.}{84}{section.19.3}%
+\contentsline {paragraph}{Perceptual systems.}{84}{section.19.3}%
+\contentsline {paragraph}{Institutional legibility.}{84}{section.19.3}%
+\contentsline {chapter}{\numberline {20}Inverse Geometry}{85}{chapter.20}%
+\contentsline {section}{\numberline {20.1}The Vertical-Horizontal Decomposition}{85}{section.20.1}%
+\contentsline {section}{\numberline {20.2}Projected Curvature}{85}{section.20.2}%
+\contentsline {section}{\numberline {20.3}The Forward Model and Inverse Problem}{86}{section.20.3}%
+\contentsline {section}{\numberline {20.4}Reconstruction Conditions}{86}{section.20.4}%
+\contentsline {section}{\numberline {20.5}The Recovery Formula}{87}{section.20.5}%
+\contentsline {section}{\numberline {20.6}Applications}{87}{section.20.6}%
+\contentsline {paragraph}{Cognitive neuroscience.}{87}{section.20.6}%
+\contentsline {paragraph}{LLM interpretability.}{87}{section.20.6}%
+\contentsline {paragraph}{Institutional analysis.}{88}{section.20.6}%
+\contentsline {chapter}{\numberline {21}Hidden Curvature Recovery}{89}{chapter.21}%
+\contentsline {section}{\numberline {21.1}The Hidden Curvature Recovery Lemma}{89}{section.21.1}%
+\contentsline {section}{\numberline {21.2}Second-Order Correction}{90}{section.21.2}%
+\contentsline {section}{\numberline {21.3}Failure Modes}{90}{section.21.3}%
+\contentsline {subsection}{\numberline {21.3.1}Degeneracy of the Response Function}{90}{subsection.21.3.1}%
+\contentsline {subsection}{\numberline {21.3.2}Fiber Singularities}{90}{subsection.21.3.2}%
+\contentsline {subsection}{\numberline {21.3.3}Noise Domination}{90}{subsection.21.3.3}%
+\contentsline {section}{\numberline {21.4}Relation to the Projection-Collapse Principle}{91}{section.21.4}%
+\contentsline {chapter}{\numberline {22}Reconstruction Problems}{93}{chapter.22}%
+\contentsline {section}{\numberline {22.1}The Reconstruction Setting}{93}{section.22.1}%
+\contentsline {section}{\numberline {22.2}The Reconstruction Error Bound}{93}{section.22.2}%
+\contentsline {section}{\numberline {22.3}Interpretation}{94}{section.22.3}%
+\contentsline {section}{\numberline {22.4}Regularisation}{95}{section.22.4}%
+\contentsline {part}{IV\hspace {1em}Compression and Memory}{97}{part.4}%
+\contentsline {chapter}{\numberline {23}Histories and Compression}{101}{chapter.23}%
+\contentsline {section}{\numberline {23.1}History Spaces as Metric Spaces}{101}{section.23.1}%
+\contentsline {section}{\numberline {23.2}Topological Structure of the Compressed Space}{101}{section.23.2}%
+\contentsline {section}{\numberline {23.3}Boundedness and Lipschitz Compression}{102}{section.23.3}%
+\contentsline {section}{\numberline {23.4}Information Content of Compressions}{102}{section.23.4}%
+\contentsline {chapter}{\numberline {24}Sufficient Statistics}{105}{chapter.24}%
+\contentsline {section}{\numberline {24.1}Sufficient Compressions}{105}{section.24.1}%
+\contentsline {section}{\numberline {24.2}The Fisher-Neyman Factorisation}{105}{section.24.2}%
+\contentsline {section}{\numberline {24.3}Minimal Sufficient Statistics}{106}{section.24.3}%
+\contentsline {section}{\numberline {24.4}Sufficiency and Information Geometry}{106}{section.24.4}%
+\contentsline {chapter}{\numberline {25}Reconstruction Operators}{109}{chapter.25}%
+\contentsline {section}{\numberline {25.1}Reconstruction Operators}{109}{section.25.1}%
+\contentsline {section}{\numberline {25.2}Approximate Reconstruction and Minimum Error}{109}{section.25.2}%
+\contentsline {section}{\numberline {25.3}The Reconstruction Geometry}{110}{section.25.3}%
+\contentsline {section}{\numberline {25.4}Rate-Distortion Theory}{110}{section.25.4}%
+\contentsline {chapter}{\numberline {26}Stability Theory}{113}{chapter.26}%
+\contentsline {section}{\numberline {26.1}Lipschitz Stability}{113}{section.26.1}%
+\contentsline {section}{\numberline {26.2}The Truncation Stability Bound}{113}{section.26.2}%
+\contentsline {section}{\numberline {26.3}Structural Stability of Compression Schemes}{114}{section.26.3}%
+\contentsline {section}{\numberline {26.4}Applications}{115}{section.26.4}%
+\contentsline {paragraph}{Memory systems.}{115}{section.26.4}%
+\contentsline {paragraph}{Scientific models.}{115}{section.26.4}%
+\contentsline {paragraph}{Institutional memory.}{115}{section.26.4}%
+\contentsline {chapter}{\numberline {27}Memory as Compressed History}{117}{chapter.27}%
+\contentsline {chapter}{\numberline {28}Counterfactual Recovery}{119}{chapter.28}%
+\contentsline {section}{\numberline {28.1}Counterfactuals as Alternative Trajectories}{119}{section.28.1}%
+\contentsline {section}{\numberline {28.2}The Counterfactual Recovery Lemma}{119}{section.28.2}%
+\contentsline {section}{\numberline {28.3}Minimal Compression Depth for Counterfactual Reliability}{120}{section.28.3}%
+\contentsline {chapter}{\numberline {29}Alternative Histories}{123}{chapter.29}%
+\contentsline {section}{\numberline {29.1}The Alternative History Collapse Theorem}{123}{section.29.1}%
+\contentsline {section}{\numberline {29.2}The Asymmetry of Forgetting}{123}{section.29.2}%
+\contentsline {section}{\numberline {29.3}The Fiber as Indistinguishability Class}{124}{section.29.3}%
+\contentsline {section}{\numberline {29.4}Connections to Quantum Mechanics}{124}{section.29.4}%
+\contentsline {chapter}{\numberline {30}The Geometry of Forgetting}{127}{chapter.30}%
+\contentsline {section}{\numberline {30.1}Forgetting as Compression Coarsening}{127}{section.30.1}%
+\contentsline {section}{\numberline {30.2}The Geometry of Forgetting Theorem}{127}{section.30.2}%
+\contentsline {section}{\numberline {30.3}Total Entropy of Forgetting}{128}{section.30.3}%
+\contentsline {section}{\numberline {30.4}Forgetting and Reachability}{128}{section.30.4}%
+\contentsline {part}{V\hspace {1em}Cognition}{131}{part.5}%
+\contentsline {chapter}{\numberline {31}Perception as Projection}{135}{chapter.31}%
+\contentsline {section}{\numberline {31.1}The Perceptual Projection}{135}{section.31.1}%
+\contentsline {section}{\numberline {31.2}The Perception-Ambiguity Theorem}{135}{section.31.2}%
+\contentsline {section}{\numberline {31.3}Context as Fiber Reduction}{136}{section.31.3}%
+\contentsline {section}{\numberline {31.4}Multi-Stable Perception}{136}{section.31.4}%
+\contentsline {chapter}{\numberline {32}Belief Manifolds}{139}{chapter.32}%
+\contentsline {section}{\numberline {32.1}Belief States as Probability Distributions}{139}{section.32.1}%
+\contentsline {section}{\numberline {32.2}Bayesian Updating as Geodesic Motion}{139}{section.32.2}%
+\contentsline {section}{\numberline {32.3}Admissibility on the Belief Manifold}{140}{section.32.3}%
+\contentsline {section}{\numberline {32.4}Belief Rigidity and Flexibility}{140}{section.32.4}%
+\contentsline {chapter}{\numberline {33}Constraint-Guided Inference}{143}{chapter.33}%
+\contentsline {section}{\numberline {33.1}The Constrained Inference Action}{143}{section.33.1}%
+\contentsline {section}{\numberline {33.2}The Constrained Inference Geodesic Equation}{143}{section.33.2}%
+\contentsline {section}{\numberline {33.3}Interpretation}{144}{section.33.3}%
+\contentsline {paragraph}{Unconstrained inference ($\mitlambda = 0$).}{144}{section.33.3}%
+\contentsline {paragraph}{Strongly constrained inference ($\mitlambda \to \infty $).}{145}{section.33.3}%
+\contentsline {section}{\numberline {33.4}Barrier Potentials and Epistemic Walls}{145}{section.33.4}%
+\contentsline {chapter}{\numberline {34}Memory Fields}{147}{chapter.34}%
+\contentsline {section}{\numberline {34.1}The Memory Field Equation}{147}{section.34.1}%
+\contentsline {section}{\numberline {34.2}Retrieval Threshold and the Active Memory Set}{148}{section.34.2}%
+\contentsline {section}{\numberline {34.3}Connection to Ecphory}{148}{section.34.3}%
+\contentsline {chapter}{\numberline {35}Ecphory and Retrieval}{151}{chapter.35}%
+\contentsline {section}{\numberline {35.1}The Ecphory Threshold Lemma}{151}{section.35.1}%
+\contentsline {section}{\numberline {35.2}Retrieval Set Dynamics}{151}{section.35.2}%
+\contentsline {section}{\numberline {35.3}Tip-of-the-Tongue as Boundary Proximity}{152}{section.35.3}%
+\contentsline {section}{\numberline {35.4}Ecphory and Admissibility}{152}{section.35.4}%
+\contentsline {chapter}{\numberline {36}Consciousness as Reachability}{155}{chapter.36}%
+\contentsline {section}{\numberline {36.1}Global Workspace Theory, Reformulated}{155}{section.36.1}%
+\contentsline {section}{\numberline {36.2}The Conscious Reachability Proposition}{155}{section.36.2}%
+\contentsline {section}{\numberline {36.3}Unconscious Processing as Local Reachability}{156}{section.36.3}%
+\contentsline {section}{\numberline {36.4}Anesthesia and Reachability Collapse}{156}{section.36.4}%
+\contentsline {section}{\numberline {36.5}Phenomenal vs.\ Access Consciousness}{157}{section.36.5}%
+\contentsline {section}{\numberline {36.6}Summary}{157}{section.36.6}%
+\contentsline {chapter}{\numberline {37}Self Models}{159}{chapter.37}%
+\contentsline {section}{\numberline {37.1}Self-Referential Maps}{159}{section.37.1}%
+\contentsline {section}{\numberline {37.2}The Self-Model Fixed Point Theorem}{159}{section.37.2}%
+\contentsline {section}{\numberline {37.3}What Makes the Map a Contraction?}{160}{section.37.3}%
+\contentsline {section}{\numberline {37.4}Identity Across Time}{160}{section.37.4}%
+\contentsline {section}{\numberline {37.5}Self-Models in AI Systems}{161}{section.37.5}%
+\contentsline {chapter}{\numberline {38}Synthetic Cognition}{163}{chapter.38}%
+\contentsline {section}{\numberline {38.1}The Four Conditions}{163}{section.38.1}%
+\contentsline {section}{\numberline {38.2}Current AI Systems Against the Criterion}{164}{section.38.2}%
+\contentsline {section}{\numberline {38.3}The Relationship to Turing's Test}{164}{section.38.3}%
+\contentsline {part}{VI\hspace {1em}Language and Meaning}{167}{part.6}%
+\contentsline {chapter}{\numberline {39}Meaning as Constraint}{171}{chapter.39}%
+\contentsline {section}{\numberline {39.1}Continuation Spaces}{171}{section.39.1}%
+\contentsline {section}{\numberline {39.2}The Meaning-as-Constraint Theorem}{171}{section.39.2}%
+\contentsline {section}{\numberline {39.3}Semantic Degeneracy and Ambiguity}{172}{section.39.3}%
+\contentsline {section}{\numberline {39.4}Meaning and the Master Theorem}{172}{section.39.4}%
+\contentsline {chapter}{\numberline {40}Distinctions and Categories}{175}{chapter.40}%
+\contentsline {section}{\numberline {40.1}Categories as High-Reachability Regions}{175}{section.40.1}%
+\contentsline {section}{\numberline {40.2}Category Boundaries as Reachability Frontiers}{176}{section.40.2}%
+\contentsline {section}{\numberline {40.3}Category Formation and Distinction Preservation}{176}{section.40.3}%
+\contentsline {section}{\numberline {40.4}Whorf's Hypothesis as Reachability Claim}{176}{section.40.4}%
+\contentsline {chapter}{\numberline {41}Semantic Reachability}{179}{chapter.41}%
+\contentsline {section}{\numberline {41.1}The Semantic Reachability Metric}{179}{section.41.1}%
+\contentsline {section}{\numberline {41.2}Metric Axioms}{179}{section.41.2}%
+\contentsline {section}{\numberline {41.3}Geodesics and Analogical Reasoning}{180}{section.41.3}%
+\contentsline {section}{\numberline {41.4}The RDR Conjecture in Language}{180}{section.41.4}%
+\contentsline {chapter}{\numberline {42}Projection Failure}{183}{chapter.42}%
+\contentsline {section}{\numberline {42.1}The Projection Failure Theorem}{183}{section.42.1}%
+\contentsline {section}{\numberline {42.2}Context as Fiber Reducer}{183}{section.42.2}%
+\contentsline {section}{\numberline {42.3}Systematic Ambiguity Classes}{183}{section.42.3}%
+\contentsline {paragraph}{Lexical ambiguity.}{184}{section.42.3}%
+\contentsline {paragraph}{Structural ambiguity.}{184}{section.42.3}%
+\contentsline {paragraph}{Referential ambiguity.}{184}{section.42.3}%
+\contentsline {chapter}{\numberline {43}Gesture Before Symbol}{185}{chapter.43}%
+\contentsline {section}{\numberline {43.1}Gesture Canonicalisation}{185}{section.43.1}%
+\contentsline {section}{\numberline {43.2}Information Content of Canonicalisation}{186}{section.43.2}%
+\contentsline {section}{\numberline {43.3}Language Origins}{186}{section.43.3}%
+\contentsline {chapter}{\numberline {44}Language as Compression}{187}{chapter.44}%
+\contentsline {section}{\numberline {44.1}The Language Compression Bound}{187}{section.44.1}%
+\contentsline {section}{\numberline {44.2}Compression Rates and Semantic Density}{188}{section.44.2}%
+\contentsline {chapter}{\numberline {45}Communication as Constraint Alignment}{189}{chapter.45}%
+\contentsline {section}{\numberline {45.1}The Communication Alignment Lemma}{189}{section.45.1}%
+\contentsline {section}{\numberline {45.2}Common Ground as Shared Admissibility}{189}{section.45.2}%
+\contentsline {section}{\numberline {45.3}Alignment Strategies}{190}{section.45.3}%
+\contentsline {paragraph}{Shared vocabulary.}{190}{section.45.3}%
+\contentsline {paragraph}{Ostension.}{190}{section.45.3}%
+\contentsline {paragraph}{Feedback loops.}{190}{section.45.3}%
+\contentsline {chapter}{\numberline {46}Document Geometry}{191}{chapter.46}%
+\contentsline {section}{\numberline {46.1}Documents as Constraint Graphs}{191}{section.46.1}%
+\contentsline {section}{\numberline {46.2}Document Distance and Paraphrase}{191}{section.46.2}%
+\contentsline {part}{VII\hspace {1em}Computation}{193}{part.7}%
+\contentsline {chapter}{\numberline {47}Flow Computing}{197}{chapter.47}%
+\contentsline {section}{\numberline {47.1}Computation as Admissible Flow}{197}{section.47.1}%
+\contentsline {section}{\numberline {47.2}Monad Composition as Repair}{198}{section.47.2}%
+\contentsline {chapter}{\numberline {48}Markov Boundaries}{199}{chapter.48}%
+\contentsline {section}{\numberline {48.1}Markov Blankets as Admissibility Boundaries}{199}{section.48.1}%
+\contentsline {section}{\numberline {48.2}Spectral Gap and Mixing Time}{199}{section.48.2}%
+\contentsline {chapter}{\numberline {49}Constraint-Preserving Architectures}{201}{chapter.49}%
+\contentsline {section}{\numberline {49.1}CPA Definition and Characterisation}{201}{section.49.1}%
+\contentsline {section}{\numberline {49.2}CPA Constructions}{201}{section.49.2}%
+\contentsline {paragraph}{Projection CPA.}{201}{section.49.2}%
+\contentsline {paragraph}{Constrained decoding.}{202}{section.49.2}%
+\contentsline {paragraph}{Lyapunov-shaped networks.}{202}{section.49.2}%
+\contentsline {section}{\numberline {49.3}CPA and Hallucination}{202}{section.49.3}%
+\contentsline {chapter}{\numberline {50}Multi-Agent Systems}{203}{chapter.50}%
+\contentsline {section}{\numberline {50.1}Multi-Agent Admissibility}{203}{section.50.1}%
+\contentsline {section}{\numberline {50.2}Incompatibility and Deadlock}{204}{section.50.2}%
+\contentsline {section}{\numberline {50.3}Nash Equilibrium as Repair Fixed Point}{204}{section.50.3}%
+\contentsline {chapter}{\numberline {51}Parliament on a Plenum}{205}{chapter.51}%
+\contentsline {section}{\numberline {51.1}The Plenum Model}{205}{section.51.1}%
+\contentsline {section}{\numberline {51.2}Quorum Threshold and Stability}{206}{section.51.2}%
+\contentsline {section}{\numberline {51.3}Parliament as Collective Repair System}{206}{section.51.3}%
+\contentsline {chapter}{\numberline {52}Distinction-Centred Computation}{207}{chapter.52}%
+\contentsline {section}{\numberline {52.1}DCC Definition and Efficiency Bound}{207}{section.52.1}%
+\contentsline {section}{\numberline {52.2}DCC vs.\ Standard Computation}{207}{section.52.2}%
+\contentsline {section}{\numberline {52.3}DCC in Neural Networks}{208}{section.52.3}%
+\contentsline {chapter}{\numberline {53}Admissibility Auditors}{209}{chapter.53}%
+\contentsline {section}{\numberline {53.1}Auditor Definition and Properties}{209}{section.53.1}%
+\contentsline {section}{\numberline {53.2}Auditor Imperfection and Reachability}{209}{section.53.2}%
+\contentsline {section}{\numberline {53.3}Auditor Composition}{210}{section.53.3}%
+\contentsline {chapter}{\numberline {54}Repair Operators in Computation}{211}{chapter.54}%
+\contentsline {section}{\numberline {54.1}Error-Correcting Codes as Repair Operators}{211}{section.54.1}%
+\contentsline {section}{\numberline {54.2}Exception Handling as Boundary Repair}{211}{section.54.2}%
+\contentsline {section}{\numberline {54.3}Distributed Consensus as Collective Repair}{212}{section.54.3}%
+\contentsline {part}{VIII\hspace {1em}Biological Systems}{213}{part.8}%
+\contentsline {chapter}{\numberline {55}Organisms as Constraint Systems}{217}{chapter.55}%
+\contentsline {section}{\numberline {55.1}Metabolic Closure as Admissibility}{217}{section.55.1}%
+\contentsline {section}{\numberline {55.2}Disease as Admissibility Contraction}{218}{section.55.2}%
+\contentsline {section}{\numberline {55.3}Homeostasis as Repair Equilibrium}{218}{section.55.3}%
+\contentsline {section}{\numberline {55.4}Evolution as Long-Run Repair}{218}{section.55.4}%
+\contentsline {chapter}{\numberline {56}Fungal Networks}{221}{chapter.56}%
+\contentsline {section}{\numberline {56.1}Mycelial Dynamics as RSVP Flow}{221}{section.56.1}%
+\contentsline {section}{\numberline {56.2}Network Topology and Efficiency}{221}{section.56.2}%
+\contentsline {section}{\numberline {56.3}Wood Wide Web}{222}{section.56.3}%
+\contentsline {chapter}{\numberline {57}Morphogenesis}{223}{chapter.57}%
+\contentsline {section}{\numberline {57.1}The Developmental Admissibility Field}{223}{section.57.1}%
+\contentsline {section}{\numberline {57.2}Waddington's Landscape}{223}{section.57.2}%
+\contentsline {section}{\numberline {57.3}Repair: Yamanaka Reprogramming}{224}{section.57.3}%
+\contentsline {chapter}{\numberline {58}Ecological Reachability}{225}{chapter.58}%
+\contentsline {section}{\numberline {58.1}Ecosystem as Admissibility Field}{225}{section.58.1}%
+\contentsline {section}{\numberline {58.2}Keystone Species as Reachability Hubs}{225}{section.58.2}%
+\contentsline {section}{\numberline {58.3}Trophic Cascades as Non-Commutative Repair}{226}{section.58.3}%
+\contentsline {chapter}{\numberline {59}Distributed Intelligence}{227}{chapter.59}%
+\contentsline {section}{\numberline {59.1}The Emergent Intelligence Criterion}{227}{section.59.1}%
+\contentsline {section}{\numberline {59.2}Stigmergy as Distributed RSVP}{227}{section.59.2}%
+\contentsline {section}{\numberline {59.3}Immune System as Distributed Repair}{228}{section.59.3}%
+\contentsline {chapter}{\numberline {60}Evolutionary Repair}{229}{chapter.60}%
+\contentsline {section}{\numberline {60.1}Selection as Repair Operator}{229}{section.60.1}%
+\contentsline {section}{\numberline {60.2}Genetic Drift as Noise in the Repair Operator}{229}{section.60.2}%
+\contentsline {section}{\numberline {60.3}Speciation as Admissibility Field Splitting}{230}{section.60.3}%
+\contentsline {chapter}{\numberline {61}Biological Compression}{231}{chapter.61}%
+\contentsline {section}{\numberline {61.1}The Genome as Compression Operator}{231}{section.61.1}%
+\contentsline {section}{\numberline {61.2}Degeneracy and Robustness}{231}{section.61.2}%
+\contentsline {section}{\numberline {61.3}Neural Compression}{232}{section.61.3}%
+\contentsline {part}{IX\hspace {1em}Institutions and Society}{233}{part.9}%
+\contentsline {chapter}{\numberline {62}Collective Belief Systems}{237}{chapter.62}%
+\contentsline {section}{\numberline {62.1}Collective Belief as Constrained Product Manifold}{237}{section.62.1}%
+\contentsline {section}{\numberline {62.2}Echo Chambers as Disconnected Belief Graphs}{237}{section.62.2}%
+\contentsline {section}{\numberline {62.3}Institutional Memory as Belief Compression}{238}{section.62.3}%
+\contentsline {chapter}{\numberline {63}Institutional Memory}{239}{chapter.63}%
+\contentsline {section}{\numberline {63.1}Institutional Memory as Compression}{239}{section.63.1}%
+\contentsline {section}{\numberline {63.2}Three Institutional Memory Modes}{239}{section.63.2}%
+\contentsline {paragraph}{Explicit records}{239}{section.63.2}%
+\contentsline {paragraph}{Procedural knowledge}{239}{section.63.2}%
+\contentsline {paragraph}{Tacit knowledge}{239}{section.63.2}%
+\contentsline {section}{\numberline {63.3}The Stability-Adaptability Tradeoff}{240}{section.63.3}%
+\contentsline {chapter}{\numberline {64}Legibility and Projection}{241}{chapter.64}%
+\contentsline {section}{\numberline {64.1}The Legibility Collapse Theorem}{241}{section.64.1}%
+\contentsline {section}{\numberline {64.2}Scott's Examples as Projection Failures}{241}{section.64.2}%
+\contentsline {paragraph}{Scientific forestry.}{241}{section.64.2}%
+\contentsline {paragraph}{Authoritarian high modernist cities.}{242}{section.64.2}%
+\contentsline {paragraph}{Collectivisation.}{242}{section.64.2}%
+\contentsline {section}{\numberline {64.3}Participatory Institutions as Resolution Increase}{242}{section.64.3}%
+\contentsline {chapter}{\numberline {65}Repair Theory}{243}{chapter.65}%
+\contentsline {section}{\numberline {65.1}Damage, Deficit, and Repair}{243}{section.65.1}%
+\contentsline {section}{\numberline {65.2}The Reachability Expansion Theorem}{244}{section.65.2}%
+\contentsline {section}{\numberline {65.3}Minimal and Maximal Repair}{245}{section.65.3}%
+\contentsline {section}{\numberline {65.4}Instances Across Domains}{245}{section.65.4}%
+\contentsline {paragraph}{Biological.}{245}{section.65.4}%
+\contentsline {paragraph}{Cognitive.}{245}{section.65.4}%
+\contentsline {paragraph}{Institutional.}{245}{section.65.4}%
+\contentsline {paragraph}{Semantic.}{245}{section.65.4}%
+\contentsline {chapter}{\numberline {66}Repair Composition and Non-Commutativity}{247}{chapter.66}%
+\contentsline {section}{\numberline {66.1}Repair Algebras}{247}{section.66.1}%
+\contentsline {section}{\numberline {66.2}The Non-Commutativity Theorem}{247}{section.66.2}%
+\contentsline {section}{\numberline {66.3}Commuting Conditions}{249}{section.66.3}%
+\contentsline {section}{\numberline {66.4}Fiscal Reachability}{249}{section.66.4}%
+\contentsline {chapter}{\numberline {67}Repair Fixed Points and Governance}{251}{chapter.67}%
+\contentsline {section}{\numberline {67.1}Repair Orbits and Fixed Points}{251}{section.67.1}%
+\contentsline {section}{\numberline {67.2}Existence and Stability of Repair Fixed Points}{251}{section.67.2}%
+\contentsline {section}{\numberline {67.3}The Repair Lyapunov Condition}{252}{section.67.3}%
+\contentsline {section}{\numberline {67.4}Governance as Repair Field Management}{252}{section.67.4}%
+\contentsline {section}{\numberline {67.5}Summary}{253}{section.67.5}%
+\contentsline {chapter}{\numberline {68}Coordination Geometry}{255}{chapter.68}%
+\contentsline {section}{\numberline {68.1}Coordination as HYDRA Colimit}{255}{section.68.1}%
+\contentsline {section}{\numberline {68.2}Coordination Cost and Common Knowledge}{255}{section.68.2}%
+\contentsline {section}{\numberline {68.3}Institutions as Coordination Infrastructure}{256}{section.68.3}%
+\contentsline {chapter}{\numberline {69}Collapse and Failure}{257}{chapter.69}%
+\contentsline {section}{\numberline {69.1}The Collapse Threshold Theorem}{257}{section.69.1}%
+\contentsline {section}{\numberline {69.2}Collapse Signatures}{257}{section.69.2}%
+\contentsline {paragraph}{Critical slowing down.}{257}{section.69.2}%
+\contentsline {paragraph}{Increased variance.}{257}{section.69.2}%
+\contentsline {paragraph}{Spatial correlation.}{257}{section.69.2}%
+\contentsline {section}{\numberline {69.3}Resilience Design}{258}{section.69.3}%
+\contentsline {part}{X\hspace {1em}Physics and Cosmology}{259}{part.10}%
+\contentsline {chapter}{\numberline {70}Capacity Fields}{263}{chapter.70}%
+\contentsline {section}{\numberline {70.1}The Scalar Capacity Field}{263}{section.70.1}%
+\contentsline {section}{\numberline {70.2}The Capacity Transport Equation}{263}{section.70.2}%
+\contentsline {section}{\numberline {70.3}Stationary Capacity Fields}{264}{section.70.3}%
+\contentsline {section}{\numberline {70.4}Capacity Curvature and Semantic Meaning}{264}{section.70.4}%
+\contentsline {section}{\numberline {70.5}The Reachability-Capacity Relationship}{264}{section.70.5}%
+\contentsline {chapter}{\numberline {71}Transport Fields}{267}{chapter.71}%
+\contentsline {section}{\numberline {71.1}The Vector Transport Field}{267}{section.71.1}%
+\contentsline {section}{\numberline {71.2}Transport Field Equations}{267}{section.71.2}%
+\contentsline {section}{\numberline {71.3}Curl, Divergence, and Reachability Topology}{268}{section.71.3}%
+\contentsline {section}{\numberline {71.4}Circulation and Topological Trapping}{268}{section.71.4}%
+\contentsline {section}{\numberline {71.5}Summary}{269}{section.71.5}%
+\contentsline {chapter}{\numberline {72}Entropy Fields}{271}{chapter.72}%
+\contentsline {section}{\numberline {72.1}The Entropy Field}{271}{section.72.1}%
+\contentsline {section}{\numberline {72.2}The Entropy Field Equation}{271}{section.72.2}%
+\contentsline {section}{\numberline {72.3}The RSVP Second Law}{272}{section.72.3}%
+\contentsline {section}{\numberline {72.4}Entropy and Admissibility Boundary Contraction}{272}{section.72.4}%
+\contentsline {section}{\numberline {72.5}Entropy Fields Across Domains}{273}{section.72.5}%
+\contentsline {paragraph}{Cosmology.}{273}{section.72.5}%
+\contentsline {paragraph}{Cognitive aging.}{273}{section.72.5}%
+\contentsline {paragraph}{Institutional decay.}{273}{section.72.5}%
+\contentsline {chapter}{\numberline {73}Reachability Dynamics}{275}{chapter.73}%
+\contentsline {section}{\numberline {73.1}Setup: Moving Admissibility Boundary}{275}{section.73.1}%
+\contentsline {section}{\numberline {73.2}Reynolds Transport Theorem Application}{275}{section.73.2}%
+\contentsline {section}{\numberline {73.3}Interpretation of the Three Terms}{276}{section.73.3}%
+\contentsline {section}{\numberline {73.4}Special Cases}{277}{section.73.4}%
+\contentsline {subsection}{\numberline {73.4.1}Incompressible Transport}{277}{subsection.73.4.1}%
+\contentsline {subsection}{\numberline {73.4.2}No Repair () and No Entropy}{277}{subsection.73.4.2}%
+\contentsline {subsection}{\numberline {73.4.3}Static Fields (, $\mathbf {v}=0$)}{277}{subsection.73.4.3}%
+\contentsline {subsection}{\numberline {73.4.4}Homeostatic Condition}{277}{subsection.73.4.4}%
+\contentsline {chapter}{\numberline {74}Lamphrodyne Relaxation}{279}{chapter.74}%
+\contentsline {section}{\numberline {74.1}Field Strain}{279}{section.74.1}%
+\contentsline {section}{\numberline {74.2}The Lamphrodyne Relaxation Equation}{279}{section.74.2}%
+\contentsline {section}{\numberline {74.3}The Gradient Dissipation Theorem}{280}{section.74.3}%
+\contentsline {section}{\numberline {74.4}Lamphrodyne vs.\ Entropy Increase}{281}{section.74.4}%
+\contentsline {section}{\numberline {74.5}Applications}{281}{section.74.5}%
+\contentsline {paragraph}{Physical systems.}{281}{section.74.5}%
+\contentsline {paragraph}{Cognitive consolidation.}{281}{section.74.5}%
+\contentsline {paragraph}{Institutional normalisation.}{281}{section.74.5}%
+\contentsline {chapter}{\numberline {75}Cosmological Reachability}{283}{chapter.75}%
+\contentsline {section}{\numberline {75.1}Cosmological Admissibility}{283}{section.75.1}%
+\contentsline {section}{\numberline {75.2}Dark Energy as Reachability Limiter}{283}{section.75.2}%
+\contentsline {chapter}{\numberline {76}Falling Universes}{285}{chapter.76}%
+\contentsline {section}{\numberline {76.1}Physical Constants as Trajectory}{285}{section.76.1}%
+\contentsline {section}{\numberline {76.2}The Landscape as Admissibility Manifold}{285}{section.76.2}%
+\contentsline {chapter}{\numberline {77}Reconstruction from Cosmological Signals}{287}{chapter.77}%
+\contentsline {section}{\numberline {77.1}CMB as Compressed History}{287}{section.77.1}%
+\contentsline {section}{\numberline {77.2}Information Lost to the Horizon}{288}{section.77.2}%
+\contentsline {section}{\numberline {77.3}Gravitational Waves as Independent Channel}{288}{section.77.3}%
+\contentsline {part}{XI\hspace {1em}Artificial Intelligence}{289}{part.11}%
+\contentsline {chapter}{\numberline {78}Foundation Models}{293}{chapter.78}%
+\contentsline {section}{\numberline {78.1}Foundation Models as Projection Systems}{293}{section.78.1}%
+\contentsline {section}{\numberline {78.2}Scaling Laws as Reachability Expansion}{293}{section.78.2}%
+\contentsline {section}{\numberline {78.3}In-Context Learning as Fiber Reduction}{294}{section.78.3}%
+\contentsline {chapter}{\numberline {79}Projection Architectures}{295}{chapter.79}%
+\contentsline {section}{\numberline {79.1}Attention as Projection}{295}{section.79.1}%
+\contentsline {section}{\numberline {79.2}Transformer Depth as Projection Cascade}{295}{section.79.2}%
+\contentsline {section}{\numberline {79.3}Skip Connections as Bypass}{296}{section.79.3}%
+\contentsline {chapter}{\numberline {80}Distinction Collapse in LLMs}{297}{chapter.80}%
+\contentsline {section}{\numberline {80.1}Hallucination as Fiber Centroid}{297}{section.80.1}%
+\contentsline {section}{\numberline {80.2}Hallucination Rates and Fiber Entropy}{297}{section.80.2}%
+\contentsline {section}{\numberline {80.3}Mitigation Strategies as Fiber Reduction}{298}{section.80.3}%
+\contentsline {paragraph}{Retrieval-augmented generation (RAG).}{298}{section.80.3}%
+\contentsline {paragraph}{Chain-of-thought prompting.}{298}{section.80.3}%
+\contentsline {paragraph}{Self-consistency.}{298}{section.80.3}%
+\contentsline {paragraph}{Fine-tuning on verified facts.}{298}{section.80.3}%
+\contentsline {chapter}{\numberline {81}Multimodal Reasoning}{299}{chapter.81}%
+\contentsline {section}{\numberline {81.1}Multimodal Alignment Condition}{299}{section.81.1}%
+\contentsline {section}{\numberline {81.2}CLIP as Metric Alignment}{299}{section.81.2}%
+\contentsline {section}{\numberline {81.3}Cross-Modal Distinction Collapse}{300}{section.81.3}%
+\contentsline {paragraph}{Colour blindness.}{300}{section.81.3}%
+\contentsline {paragraph}{Tone in tonal languages.}{300}{section.81.3}%
+\contentsline {chapter}{\numberline {82}Visual Chain of Thought}{301}{chapter.82}%
+\contentsline {section}{\numberline {82.1}CoT as Anti-Collapse Mechanism}{301}{section.82.1}%
+\contentsline {section}{\numberline {82.2}Visual CoT}{301}{section.82.2}%
+\contentsline {section}{\numberline {82.3}Self-Consistency Decoding}{302}{section.82.3}%
+\contentsline {chapter}{\numberline {83}Constraint-Preserving AI}{303}{chapter.83}%
+\contentsline {section}{\numberline {83.1}Safety as Admissibility Maintenance}{303}{section.83.1}%
+\contentsline {section}{\numberline {83.2}Alignment Approaches as Admissibility Approximations}{304}{section.83.2}%
+\contentsline {section}{\numberline {83.3}Jailbreaking as Boundary Circumvention}{304}{section.83.3}%
+\contentsline {chapter}{\numberline {84}Synthetic Minds}{307}{chapter.84}%
+\contentsline {section}{\numberline {84.1}General Intelligence as Reachability Navigation}{307}{section.84.1}%
+\contentsline {section}{\numberline {84.2}The Chinese Room Revisited}{307}{section.84.2}%
+\contentsline {section}{\numberline {84.3}What Current AI Lacks}{308}{section.84.3}%
+\contentsline {part}{XII\hspace {1em}Unification}{309}{part.12}%
+\contentsline {chapter}{\numberline {85}A General Theory of Projection}{313}{chapter.85}%
+\contentsline {section}{\numberline {85.1}Distinction-Sensitive Reachability Measure}{313}{section.85.1}%
+\contentsline {section}{\numberline {85.2}The General Projection Theorem}{313}{section.85.2}%
+\contentsline {section}{\numberline {85.3}Domain Instances}{314}{section.85.3}%
+\contentsline {section}{\numberline {85.4}Lossless Projection Characterisation}{315}{section.85.4}%
+\contentsline {section}{\numberline {85.5}Projection Composition}{315}{section.85.5}%
+\contentsline {chapter}{\numberline {86}A General Theory of Repair}{317}{chapter.86}%
+\contentsline {section}{\numberline {86.1}The Repair Convergence Theorem}{317}{section.86.1}%
+\contentsline {section}{\numberline {86.2}Domain Instances}{318}{section.86.2}%
+\contentsline {subsection}{\numberline {86.2.1}Biological Repair}{318}{subsection.86.2.1}%
+\contentsline {subsection}{\numberline {86.2.2}Cognitive Repair}{318}{subsection.86.2.2}%
+\contentsline {subsection}{\numberline {86.2.3}Institutional Repair}{318}{subsection.86.2.3}%
+\contentsline {subsection}{\numberline {86.2.4}Semantic Repair}{318}{subsection.86.2.4}%
+\contentsline {subsection}{\numberline {86.2.5}Physical Relaxation}{318}{subsection.86.2.5}%
+\contentsline {section}{\numberline {86.3}Repair vs.\ Optimisation}{319}{section.86.3}%
+\contentsline {section}{\numberline {86.4}The Repair-Reachability Duality}{319}{section.86.4}%
+\contentsline {chapter}{\numberline {87}Reachability Across Domains}{321}{chapter.87}%
+\contentsline {section}{\numberline {87.1}Cross-Domain Universality}{321}{section.87.1}%
+\contentsline {section}{\numberline {87.2}Structural Isomorphisms}{322}{section.87.2}%
+\contentsline {section}{\numberline {87.3}The Invariant Core}{322}{section.87.3}%
+\contentsline {chapter}{\numberline {88}Constraint as Ontological Primitive}{323}{chapter.88}%
+\contentsline {section}{\numberline {88.1}The Regress Argument}{323}{section.88.1}%
+\contentsline {section}{\numberline {88.2}Objections and Replies}{324}{section.88.2}%
+\contentsline {subsection}{\numberline {88.2.1}The Naturalist Objection}{324}{subsection.88.2.1}%
+\contentsline {subsection}{\numberline {88.2.2}The Givenness Objection}{324}{subsection.88.2.2}%
+\contentsline {subsection}{\numberline {88.2.3}The Pragmatist Objection}{324}{subsection.88.2.3}%
+\contentsline {section}{\numberline {88.3}The Formal Argument}{324}{section.88.3}%
+\contentsline {section}{\numberline {88.4}Toward a Constraint-First Science}{325}{section.88.4}%
+\contentsline {chapter}{\numberline {89}The Geometry of Meaning}{327}{chapter.89}%
+\contentsline {section}{\numberline {89.1}The Master Theorem}{327}{section.89.1}%
+\contentsline {section}{\numberline {89.2}Domain Instances}{328}{section.89.2}%
+\contentsline {section}{\numberline {89.3}The CPR Triad as Corollary}{328}{section.89.3}%
+\contentsline {chapter}{\numberline {90}Clarifications, Caveats, and Open Problems}{331}{chapter.90}%
+\contentsline {section}{\numberline {90.1}Canonical Clarifications}{331}{section.90.1}%
+\contentsline {section}{\numberline {90.2}Genuine Open Problems}{333}{section.90.2}%
+\contentsline {chapter}{\numberline {91}Future Directions}{335}{chapter.91}%
+\contentsline {section}{\numberline {91.1}Immediate Mathematical Priorities}{335}{section.91.1}%
+\contentsline {subsection}{\numberline {91.1.1}Restricted RDR Proof}{335}{subsection.91.1.1}%
+\contentsline {subsection}{\numberline {91.1.2}Lamphrodyne in Coupled RSVP}{335}{subsection.91.1.2}%
+\contentsline {section}{\numberline {91.2}RSVP → Standard Physics}{335}{section.91.2}%
+\contentsline {paragraph}{Hydrodynamic limit.}{335}{section.91.2}%
+\contentsline {paragraph}{Thermodynamic limit.}{336}{section.91.2}%
+\contentsline {paragraph}{Geometric limit.}{336}{section.91.2}%
+\contentsline {section}{\numberline {91.3}Formal Verification}{336}{section.91.3}%
+\contentsline {section}{\numberline {91.4}Empirical Programme}{336}{section.91.4}%
+\contentsline {paragraph}{Hallucination geometry.}{336}{section.91.4}%
+\contentsline {paragraph}{Repair non-commutativity in policy.}{336}{section.91.4}%
+\contentsline {paragraph}{Semantic curvature at category boundaries.}{336}{section.91.4}%
+\contentsline {paragraph}{Reachability volume and resilience.}{336}{section.91.4}%
+\contentsline {section}{\numberline {91.5}Domain Extensions}{336}{section.91.5}%
+\contentsline {chapter}{\numberline {92}Toward a Constraint-First Science}{339}{chapter.92}%
+\contentsline {section}{\numberline {92.1}The Inversion}{339}{section.92.1}%
+\contentsline {section}{\numberline {92.2}The Unifying Formula}{339}{section.92.2}%
+\contentsline {section}{\numberline {92.3}What Constraint-First Science Changes}{340}{section.92.3}%
+\contentsline {section}{\numberline {92.4}A Final Observation}{340}{section.92.4}%
+\contentsline {chapter}{References}{341}{chapter*.6}%
+\contentsline {chapter}{The RSVP Field Formalism}{343}{chapter*.7}%
+\contentsline {chapter}{Appendix A: RSVP Field Formalism}{343}{chapter*.7}%
+\contentsline {section}{\numberline {92.5}Primitive Objects and Axioms}{343}{section.92.5}%
+\contentsline {section}{\numberline {92.6}Admissibility}{343}{section.92.6}%
+\contentsline {section}{\numberline {92.7}Reachability}{344}{section.92.7}%
+\contentsline {section}{\numberline {92.8}Field Dynamics}{344}{section.92.8}%
+\contentsline {section}{\numberline {92.9}The Fundamental Reachability Equation}{344}{section.92.9}%
+\contentsline {section}{\numberline {92.10}Domain Correspondences}{345}{section.92.10}%
+\contentsline {section}{\numberline {92.11}Lamphrodyne Relaxation}{345}{section.92.11}%
+\contentsline {chapter}{CLIO: Projection Geometry}{347}{chapter*.14}%
+\contentsline {chapter}{Appendix B: CLIO Formal Development}{347}{chapter*.14}%
+\contentsline {section}{\numberline {92.12}Projection Structure}{347}{section.92.12}%
+\contentsline {section}{\numberline {92.13}Collapse Operators}{348}{section.92.13}%
+\contentsline {section}{\numberline {92.14}Intelligence as Distinction Preservation}{348}{section.92.14}%
+\contentsline {section}{\numberline {92.15}Reconstruction Geometry}{348}{section.92.15}%
+\contentsline {section}{\numberline {92.16}CLIO Across Domains}{349}{section.92.16}%
+\contentsline {chapter}{\textsc {Mem}|8: Memory Field Formalism}{351}{chapter*.15}%
+\contentsline {chapter}{Appendix C: MEM|8 Formal Specification}{351}{chapter*.15}%
+\contentsline {section}{\numberline {92.17}Primitive Objects}{351}{section.92.17}%
+\contentsline {section}{\numberline {92.18}Memory Dynamics}{351}{section.92.18}%
+\contentsline {section}{\numberline {92.19}Ecphory}{351}{section.92.19}%
+\contentsline {section}{\numberline {92.20}Memory as Compression}{352}{section.92.20}%
+\contentsline {section}{\numberline {92.21}The Three-Layer Architecture}{352}{section.92.21}%
+\contentsline {section}{\numberline {92.22}Connection to Compressed Causality}{352}{section.92.22}%
+\contentsline {chapter}{\textsc {Spherepop} Calculus}{353}{chapter*.16}%
+\contentsline {chapter}{Appendix D: Spherepop Calculus}{353}{chapter*.16}%
+\contentsline {section}{\numberline {92.23}Two Levels of Operation}{353}{section.92.23}%
+\contentsline {section}{\numberline {92.24}Primitive Operators}{353}{section.92.24}%
+\contentsline {section}{\numberline {92.25}Composition Rules}{354}{section.92.25}%
+\contentsline {section}{\numberline {92.26}Normal Forms}{354}{section.92.26}%
+\contentsline {section}{\numberline {92.27}Conservation Laws}{355}{section.92.27}%
+\contentsline {section}{\numberline {92.28}Admissibility Correspondence Theorem}{355}{section.92.28}%
+\contentsline {section}{\numberline {92.29}Complexity and Decidability}{356}{section.92.29}%
+\contentsline {chapter}{Notation, Dependencies, and Framework Map}{357}{chapter*.17}%
+\contentsline {chapter}{Appendix E: Notation and Framework Map}{357}{chapter*.17}%
+\contentsline {section}{\numberline {92.30}Symbol Reference}{357}{section.92.30}%
+\contentsline {section}{\numberline {92.31}Theorem Dependency Graph}{358}{section.92.31}%
+\contentsline {section}{\numberline {92.32}Framework Dependency Map}{359}{section.92.32}%
+\contentsline {section}{\numberline {92.33}Chapter Dependency Guide}{359}{section.92.33}%
+\contentsline {chapter}{Index}{361}{section*.18}%
+\contentsfinish 
