@@ -2,7 +2,7 @@
 
 * [The Trajectory Canvas](https://standardgalactic.github.io/cpr-textbook/The_Trajectory_Canvas.pdf)
 
-[History-Native Runtime](https://standardgalactic.github.io/cpr-textbook/history_native_runtime.pdf)
+[History-Native Runtimes](https://standardgalactic.github.io/cpr-textbook/history_native_runtime.pdf)
 
 * [Notes](https://standardgalactic.github.io/cpr-textbook/History_Native_Runtimes.pdf)
 
